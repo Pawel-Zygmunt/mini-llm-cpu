@@ -29,10 +29,10 @@ Stan na 30.12.2026. Notatka zbiera wszystkie eksperymenty agenta „opus trener�
 
 ## Część A: punkt wyjścia
 
-1. **Przegląd folderu Badania-SNN (eksperymenty 01–B73) i literatury.** Notatka przeglądowa (poza repo).
+1. **Przegląd folderu Badania-SNN (eksperymenty 01–B73) i literatury.** Notatka: [`research/przeglad-i-kierunki.md`](research/przeglad-i-kierunki.md).
    - Wniosek: badania krążyły w kółko. Każdy ręcznie zaprojektowany mechanizm (wzrost, ciekawość, podsieci) działał na swoim zadaniu, ale prosty punkt odniesienia osiągał to samo.
    - Jedynym działającym elementem była szybka pamięć epizodyczna (B66).
-2. **Konsultacja z Opus 5.6** (bez wzmianki o LLM). (poza repo).
+2. **Konsultacja z Opus 5.6** (bez wzmianki o LLM): [pytanie](research/konsultacja-opus56-pytanie.md) i [odpowiedź](research/konsultacja-opus56-odpowiedz.md).
    - Rekomendacja: nie zaczynać od meta-uczonej reguły wzrostu, bo to zajęte pole i wysokie ryzyko.
    - Lepiej postawić węższe pytanie: kiedy zapis epizodu staje się umiejętnością.
 
@@ -259,3 +259,4 @@ Pamięć, która **szuka dwa razy**. Najpierw znajduje „przyjaciel Bilo to Tev
 - `siec-zlozona/wyniki13/`: wyniki etapu 13 w JSON.
 - `moduly-mowy/PLAN.md`: mała skala (obszar mowy, testy 1–6).
 - `neuro-chip/`: raporty agenta Neuro Chip (NC1, równoległe, NC2, NC3).
+- `research/`: przegląd literatury i kierunków oraz konsultacja z Opus 5.6.
