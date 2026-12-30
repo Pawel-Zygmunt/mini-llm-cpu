@@ -1,0 +1,17 @@
+{
+ "nazwa": "mod_d256_L6_50M",
+ "preset": "modern",
+ "d": 256,
+ "L": 6,
+ "H": 4,
+ "parametry": 5773361,
+ "znaki": 50000000.0,
+ "kroki": 1554,
+ "tokeny": 12730368,
+ "czas": 75.51365613937378,
+ "kompilacja": true,
+ "bpc": 0.6135370925347021,
+ "znaki_na_token_val": 3.920031360250882,
+ "energia_pJ_ctx128": 7236173.94688,
+ "energia_pJ_ctx256": 7697597.19424
+}

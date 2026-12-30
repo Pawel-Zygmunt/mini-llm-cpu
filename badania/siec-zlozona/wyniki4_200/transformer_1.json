@@ -1,0 +1,65 @@
+{
+ "war": "transformer",
+ "seed": 1,
+ "parametry": 1396127,
+ "krzywa": [
+  {
+   "znaki": 1000000.0,
+   "bpc": 2.7966818809509277,
+   "impulsy_na_krok": null,
+   "energia_pJ": 6866879.999999999
+  },
+  {
+   "znaki": 3000000.0,
+   "bpc": 1.8751722574234009,
+   "impulsy_na_krok": null,
+   "energia_pJ": 6866879.999999999
+  },
+  {
+   "znaki": 10000000.0,
+   "bpc": 1.4097310304641724,
+   "impulsy_na_krok": null,
+   "energia_pJ": 6866879.999999999
+  },
+  {
+   "znaki": 30000000.0,
+   "bpc": 1.1841176748275757,
+   "impulsy_na_krok": null,
+   "energia_pJ": 6866879.999999999
+  },
+  {
+   "znaki": 60000000.0,
+   "bpc": 1.0752780437469482,
+   "impulsy_na_krok": null,
+   "energia_pJ": 6866879.999999999
+  },
+  {
+   "znaki": 100000000.0,
+   "bpc": 0.9954667091369629,
+   "impulsy_na_krok": null,
+   "energia_pJ": 6866879.999999999
+  },
+  {
+   "znaki": 199999488,
+   "bpc": 0.9108780026435852,
+   "impulsy_na_krok": null,
+   "energia_pJ": 6866879.999999999
+  }
+ ],
+ "imiona": {
+  "pierwsze": [
+   9.153763741944058,
+   2000
+  ],
+  "blisko": [
+   7.750616014486523,
+   9280
+  ],
+  "daleko": [
+   8.789527729430459,
+   2790
+  ]
+ },
+ "probka": "\n<KONIEC BAJKI>\nOnce upon a time, in a little town, there lived a little girl named Lily. She had a toy stuffed bee. Lily loved to eat pieces. She had a little seed that she did not lose the bee helped see the cat getting better. She thought it would be a good sister. She wanted to see what was going outside.\nThe cat saw a little bird with a long neck. The cat climbed down the tree and felt sad. The cat wanted to help the cat, so the cat fell off the next - it was too young and too far. The cat said sorry to the cat, \"I'm sorr",
+ "czas": 466.14604234695435
+}

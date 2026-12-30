@@ -1,0 +1,31 @@
+{
+ "nazwa": "hr_adam_m0_s1",
+ "siec": "hr",
+ "opt": "adam",
+ "mod": 0,
+ "seed": 1,
+ "szer": 192,
+ "parametry": 2916844,
+ "znaki": 200000000.0,
+ "kroki": 12434,
+ "czas": 289.88798809051514,
+ "bpc": 0.6463158269382776,
+ "aktywne_mlp": 765.234504391468,
+ "impulsy_wej": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "energia_pJ": 2585592.37632,
+ "krzywa": [
+  {
+   "znaki": 20000000.0,
+   "bpc": 0.9238125301059722
+  },
+  {
+   "znaki": 50000000.0,
+   "bpc": 0.7738507671360496
+  }
+ ],
+ "probka": "\nOne day, a little girl named Mia went to the store with her mom. Mia saw a big bricks. Mia wanted to see what was in the bricks. She asked her mom, \"Mom, can I go with the bricks?\" Her mom said, \"Yes, come see it, Mia.\"\nWhen they got to the bricks, Mia saw a button on the wall. She did not know what it was, but her mom said, \"Be careful, Mia.\" Mia had an idea. She asked her mom if she could use the bricks. Her mom said, \"Let's count the water to ten. It will make a mess.\"\nMia and her mom started counting the bricks. They made a big mess. Mia was very sad. Her mom hugged her and said, \"Then you need the bricks. You can have it outside.\" Mia learned that it's important to listen and not take things right now.\n\nOnce upon a time, there was a big, ugly bug named Bob. Bob loved to play with his friends in the park. One day, he saw a little hole near the road. He looked around and saw a big, open space.\nBob wanted to"
+}

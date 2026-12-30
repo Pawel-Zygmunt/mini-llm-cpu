@@ -1,0 +1,17 @@
+{
+ "nazwa": "gpt2_d256_L6",
+ "preset": "gpt2",
+ "d": 256,
+ "L": 6,
+ "H": 4,
+ "parametry": 5853184,
+ "znaki": 200000000.0,
+ "kroki": 6217,
+ "tokeny": 50929664,
+ "czas": 82.71214652061462,
+ "kompilacja": true,
+ "bpc": 0.5723731655761305,
+ "znaki_na_token_val": 3.920031360250882,
+ "energia_pJ_ctx128": 7228964.20864,
+ "energia_pJ_ctx256": 7690387.455999999
+}

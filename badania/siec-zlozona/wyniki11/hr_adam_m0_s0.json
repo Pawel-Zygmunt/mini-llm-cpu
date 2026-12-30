@@ -1,0 +1,31 @@
+{
+ "nazwa": "hr_adam_m0_s0",
+ "siec": "hr",
+ "opt": "adam",
+ "mod": 0,
+ "seed": 0,
+ "szer": 192,
+ "parametry": 2916844,
+ "znaki": 200000000.0,
+ "kroki": 12434,
+ "czas": 298.84703636169434,
+ "bpc": 0.6469634568163029,
+ "aktywne_mlp": 765.0467861250522,
+ "impulsy_wej": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "energia_pJ": 2585592.37632,
+ "krzywa": [
+  {
+   "znaki": 20000000.0,
+   "bpc": 0.9261230199059189
+  },
+  {
+   "znaki": 50000000.0,
+   "bpc": 0.7768398079489611
+  }
+ ],
+ "probka": "\nOne day, a little girl named Mia went to the store with her mom. Mia saw a big, scary bus and wanted to leave. Her mom said, \"Be careful, Mia.\"\nMia saw a cute bird stuck in a tree. The bird was scared and scared. Mia wanted to help the bird, so she climbed a ladder. The bird was happy to have a new friend.\nBut, a big storm came and the storm was too strong. Mia felt sad and hurt. She had an idea. Mia asked her mom if she could help the bird. Her mom gave her a treat and said yes. Because the storm was always there to play with Mia.\n\nOne day, a nice man named Tom found a big machine. He loved to use it to take it out of the machine. He would stand it on his machine and make it open with his hands. The machine was very long and strong.\nTom saw a little girl named Sue. She was sad because she lost her machine. Tom wanted to help Sue. He looked and looked, but he could not find her machine.\nTom looked and looked for Sue. He saw his big machine. He saw the machine and smiled. \""
+}

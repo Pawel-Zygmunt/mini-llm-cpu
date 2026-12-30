@@ -1,0 +1,53 @@
+{
+ "war": "lif",
+ "seed": 0,
+ "parametry": 1245279,
+ "krzywa": [
+  {
+   "znaki": 1000000.0,
+   "bpc": 3.04128360748291,
+   "impulsy_na_krok": 330.860996,
+   "energia_pJ": 337920.50907160004
+  },
+  {
+   "znaki": 3000000.0,
+   "bpc": 2.5848896503448486,
+   "impulsy_na_krok": 241.42258,
+   "energia_pJ": 247847.080318
+  },
+  {
+   "znaki": 10000000.0,
+   "bpc": 2.1308653354644775,
+   "impulsy_na_krok": 148.517822,
+   "energia_pJ": 154282.69853619998
+  },
+  {
+   "znaki": 30000000.0,
+   "bpc": 1.870202660560608,
+   "impulsy_na_krok": 135.586857,
+   "energia_pJ": 141259.9236847
+  },
+  {
+   "znaki": 59998208,
+   "bpc": 1.731627106666565,
+   "impulsy_na_krok": 150.353061,
+   "energia_pJ": 156130.9677331
+  }
+ ],
+ "imiona": {
+  "pierwsze": [
+   6.586960176284425,
+   2000
+  ],
+  "blisko": [
+   6.649015365512279,
+   9280
+  ],
+  "daleko": [
+   6.641165931008115,
+   2790
+  ]
+ },
+ "probka": "\n<KONIEC BAJKI>\nOnce upon a time, there was a big, scraie camed Max. They got have a nittle girl with his branked and went it was play to help frog. He loging was for friend, but he was happy to help and green camager.\nSoon, the gemased sonesties to the arme and the bedach other aby make reard. Tim saw soldely we can play was saves. The cat saw a cad. The dog was very seea. He put was very much in the tear and said oth the sky.\nOne day, Lily were would rige his mom. Pe felly in the park and saw a spicture for your droum was ve",
+ "czas": 558.7545897960663
+}

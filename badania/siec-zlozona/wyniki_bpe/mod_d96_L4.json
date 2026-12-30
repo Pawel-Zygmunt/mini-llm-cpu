@@ -1,0 +1,17 @@
+{
+ "nazwa": "mod_d96_L4",
+ "preset": "modern",
+ "d": 96,
+ "L": 4,
+ "H": 2,
+ "parametry": 836381,
+ "znaki": 200000000.0,
+ "kroki": 6217,
+ "tokeny": 50929664,
+ "czas": 205.46056079864502,
+ "kompilacja": true,
+ "bpc": 0.6744794067658707,
+ "znaki_na_token_val": 3.920031360250882,
+ "energia_pJ_ctx128": 1096781.42976,
+ "energia_pJ_ctx256": 1212137.2416
+}

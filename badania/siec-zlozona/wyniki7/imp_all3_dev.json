@@ -1,0 +1,804 @@
+{
+ "dev": {
+  "M0": [
+   {
+    "po_nauce": {
+     "pierwsze": 35.21432346211562,
+     "dalsze": 24.44397952927742,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "koniec": {
+     "pierwsze": 35.21432346211562,
+     "dalsze": 24.44397952927742,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "bpc_tekst": 0.9761828184127808,
+    "koszt": {},
+    "zysk_po_nauce": 0.0,
+    "zysk_koniec": 0.0,
+    "metoda": "M0_brak",
+    "cfg": {},
+    "czas": 17.36378574371338
+   }
+  ],
+  "M1": [
+   {
+    "po_nauce": {
+     "pierwsze": 32.56793884366634,
+     "dalsze": 21.277394105941056,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "koniec": {
+     "pierwsze": 33.42064375714593,
+     "dalsze": 21.539266962227412,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "bpc_tekst": 0.9759101867675781,
+    "koszt": {
+     "kroki_gradientu": 2031
+    },
+    "zysk_po_nauce": 2.6463846184492823,
+    "zysk_koniec": 1.7936797049696906,
+    "metoda": "M1_naiwne",
+    "cfg": {
+     "lr": 1e-05
+    },
+    "czas": 56.35843539237976
+   },
+   {
+    "po_nauce": {
+     "pierwsze": 28.067015900698607,
+     "dalsze": 16.495066149374857,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "koniec": {
+     "pierwsze": 29.77747583224312,
+     "dalsze": 17.778314318247915,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "bpc_tekst": 0.9817264676094055,
+    "koszt": {
+     "kroki_gradientu": 2031
+    },
+    "zysk_po_nauce": 7.147307561417016,
+    "zysk_koniec": 5.436847629872503,
+    "metoda": "M1_naiwne",
+    "cfg": {
+     "lr": 3e-05
+    },
+    "czas": 55.90764570236206
+   },
+   {
+    "po_nauce": {
+     "pierwsze": 19.820280475458517,
+     "dalsze": 9.036879623782006,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "koniec": {
+     "pierwsze": 22.177609039806217,
+     "dalsze": 12.25615512788839,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "bpc_tekst": 1.0004104375839233,
+    "koszt": {
+     "kroki_gradientu": 2031
+    },
+    "zysk_po_nauce": 15.394042986657105,
+    "zysk_koniec": 13.036714422309405,
+    "metoda": "M1_naiwne",
+    "cfg": {
+     "lr": 0.0001
+    },
+    "czas": 55.61712670326233
+   },
+   {
+    "po_nauce": {
+     "pierwsze": 14.610114364384692,
+     "dalsze": 7.242498686725352,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "koniec": {
+     "pierwsze": 19.67738213239257,
+     "dalsze": 10.268931233369512,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "bpc_tekst": 1.0839165449142456,
+    "koszt": {
+     "kroki_gradientu": 2031
+    },
+    "zysk_po_nauce": 20.60420909773093,
+    "zysk_koniec": 15.536941329723053,
+    "metoda": "M1_naiwne",
+    "cfg": {
+     "lr": 0.0003
+    },
+    "czas": 55.9209463596344
+   }
+  ],
+  "M2a": [
+   {
+    "po_nauce": {
+     "pierwsze": 32.71714478239009,
+     "dalsze": 21.50907890909196,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "koniec": {
+     "pierwsze": 32.83849636173885,
+     "dalsze": 21.575519687073925,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "bpc_tekst": 0.9750515222549438,
+    "koszt": {
+     "kroki_gradientu": 1012
+    },
+    "zysk_po_nauce": 2.497178679725529,
+    "zysk_koniec": 2.3758271003767746,
+    "metoda": "M2_sen",
+    "cfg": {
+     "lr": 1e-05,
+     "stare": true
+    },
+    "czas": 61.5207633972168
+   },
+   {
+    "po_nauce": {
+     "pierwsze": 28.94172724535844,
+     "dalsze": 17.19867081324182,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "koniec": {
+     "pierwsze": 29.25560861915583,
+     "dalsze": 18.078586312870804,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "bpc_tekst": 0.9788805842399597,
+    "koszt": {
+     "kroki_gradientu": 1012
+    },
+    "zysk_po_nauce": 6.272596216757183,
+    "zysk_koniec": 5.958714842959793,
+    "metoda": "M2_sen",
+    "cfg": {
+     "lr": 3e-05,
+     "stare": true
+    },
+    "czas": 61.647583961486816
+   },
+   {
+    "po_nauce": {
+     "pierwsze": 20.048542723295395,
+     "dalsze": 9.502136716770474,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "koniec": {
+     "pierwsze": 23.150757850841426,
+     "dalsze": 11.284445783616976,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "bpc_tekst": 0.9972562193870544,
+    "koszt": {
+     "kroki_gradientu": 1012
+    },
+    "zysk_po_nauce": 15.165780738820228,
+    "zysk_koniec": 12.063565611274196,
+    "metoda": "M2_sen",
+    "cfg": {
+     "lr": 0.0001,
+     "stare": true
+    },
+    "czas": 62.60443878173828
+   },
+   {
+    "po_nauce": {
+     "pierwsze": 13.749375540626351,
+     "dalsze": 7.065580476268661,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "koniec": {
+     "pierwsze": 18.938928701751866,
+     "dalsze": 9.121586571022247,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "bpc_tekst": 1.0617742538452148,
+    "koszt": {
+     "kroki_gradientu": 1012
+    },
+    "zysk_po_nauce": 21.46494792148927,
+    "zysk_koniec": 16.275394760363756,
+    "metoda": "M2_sen",
+    "cfg": {
+     "lr": 0.0003,
+     "stare": true
+    },
+    "czas": 65.04924821853638
+   }
+  ],
+  "M2b": [
+   {
+    "po_nauce": {
+     "pierwsze": 32.066153846886785,
+     "dalsze": 21.301420265963923,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "koniec": {
+     "pierwsze": 32.74359065815806,
+     "dalsze": 21.338087506892624,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "bpc_tekst": 0.9774754643440247,
+    "koszt": {
+     "kroki_gradientu": 1012
+    },
+    "zysk_po_nauce": 3.148169615228838,
+    "zysk_koniec": 2.47073280395756,
+    "metoda": "M2_sen_bez_starych",
+    "cfg": {
+     "lr": 1e-05,
+     "stare": false
+    },
+    "czas": 46.04217576980591
+   },
+   {
+    "po_nauce": {
+     "pierwsze": 27.360407917003613,
+     "dalsze": 15.275907078681824,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "koniec": {
+     "pierwsze": 27.73180152726224,
+     "dalsze": 16.737293202502965,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "bpc_tekst": 0.9837424755096436,
+    "koszt": {
+     "kroki_gradientu": 1012
+    },
+    "zysk_po_nauce": 7.8539155451120095,
+    "zysk_koniec": 7.482521934853384,
+    "metoda": "M2_sen_bez_starych",
+    "cfg": {
+     "lr": 3e-05,
+     "stare": false
+    },
+    "czas": 45.62916159629822
+   },
+   {
+    "po_nauce": {
+     "pierwsze": 18.049287296410572,
+     "dalsze": 7.944340627178899,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "koniec": {
+     "pierwsze": 21.07598149816622,
+     "dalsze": 9.265223203008839,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "bpc_tekst": 1.0136750936508179,
+    "koszt": {
+     "kroki_gradientu": 1012
+    },
+    "zysk_po_nauce": 17.16503616570505,
+    "zysk_koniec": 14.1383419639494,
+    "metoda": "M2_sen_bez_starych",
+    "cfg": {
+     "lr": 0.0001,
+     "stare": false
+    },
+    "czas": 45.64169406890869
+   },
+   {
+    "po_nauce": {
+     "pierwsze": 12.485303033503685,
+     "dalsze": 5.909695925270014,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "koniec": {
+     "pierwsze": 19.4329460295606,
+     "dalsze": 8.96965610811448,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "bpc_tekst": 1.115449070930481,
+    "koszt": {
+     "kroki_gradientu": 1012
+    },
+    "zysk_po_nauce": 22.72902042861194,
+    "zysk_koniec": 15.781377432555022,
+    "metoda": "M2_sen_bez_starych",
+    "cfg": {
+     "lr": 0.0003,
+     "stare": false
+    },
+    "czas": 45.732792139053345
+   }
+  ],
+  "M3": [
+   {
+    "koniec": {
+     "pierwsze": 21.294222090409797,
+     "dalsze": 14.748402009320756,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "bpc_tekst": 0.9712878465652466,
+    "cfg": {
+     "theta": 0.0,
+     "lam": 0.05,
+     "T": 4.0
+    },
+    "zysk_koniec": 13.920101371705826
+   },
+   {
+    "koniec": {
+     "pierwsze": 21.34795191095618,
+     "dalsze": 14.693727334247281,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "bpc_tekst": 0.9726129770278931,
+    "cfg": {
+     "theta": 0.0,
+     "lam": 0.05,
+     "T": 16.0
+    },
+    "zysk_koniec": 13.866371551159443
+   },
+   {
+    "koniec": {
+     "pierwsze": 21.680311925710217,
+     "dalsze": 14.765481004727384,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "bpc_tekst": 0.9736523628234863,
+    "cfg": {
+     "theta": 0.0,
+     "lam": 0.05,
+     "T": 64.0
+    },
+    "zysk_koniec": 13.534011536405405
+   },
+   {
+    "koniec": {
+     "pierwsze": 21.799673018129155,
+     "dalsze": 14.799721208040912,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "bpc_tekst": 0.9739421606063843,
+    "cfg": {
+     "theta": 0.0,
+     "lam": 0.05,
+     "T": 256.0
+    },
+    "zysk_koniec": 13.414650443986467
+   },
+   {
+    "koniec": {
+     "pierwsze": 17.579893069940347,
+     "dalsze": 11.978835571091622,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "bpc_tekst": 0.9717279076576233,
+    "cfg": {
+     "theta": 0.0,
+     "lam": 0.15,
+     "T": 4.0
+    },
+    "zysk_koniec": 17.634430392175275
+   },
+   {
+    "koniec": {
+     "pierwsze": 17.588828567275776,
+     "dalsze": 11.914753495596814,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "bpc_tekst": 0.9742064476013184,
+    "cfg": {
+     "theta": 0.0,
+     "lam": 0.15,
+     "T": 16.0
+    },
+    "zysk_koniec": 17.625494894839846
+   },
+   {
+    "koniec": {
+     "pierwsze": 17.95429522967752,
+     "dalsze": 12.009102187746516,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "bpc_tekst": 0.9770238995552063,
+    "cfg": {
+     "theta": 0.0,
+     "lam": 0.15,
+     "T": 64.0
+    },
+    "zysk_koniec": 17.260028232438103
+   },
+   {
+    "koniec": {
+     "pierwsze": 18.088202252675547,
+     "dalsze": 12.051707087265482,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "bpc_tekst": 0.9778537154197693,
+    "cfg": {
+     "theta": 0.0,
+     "lam": 0.15,
+     "T": 256.0
+    },
+    "zysk_koniec": 17.126121209440075
+   },
+   {
+    "koniec": {
+     "pierwsze": 15.08517148225219,
+     "dalsze": 10.204269062458382,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "bpc_tekst": 0.985077977180481,
+    "cfg": {
+     "theta": 0.0,
+     "lam": 0.3,
+     "T": 4.0
+    },
+    "zysk_koniec": 20.129151979863433
+   },
+   {
+    "koniec": {
+     "pierwsze": 15.05552720453464,
+     "dalsze": 10.152704190392202,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "bpc_tekst": 0.9876484870910645,
+    "cfg": {
+     "theta": 0.0,
+     "lam": 0.3,
+     "T": 16.0
+    },
+    "zysk_koniec": 20.15879625758098
+   },
+   {
+    "koniec": {
+     "pierwsze": 15.444411296046747,
+     "dalsze": 10.27005287484033,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "bpc_tekst": 0.9930105805397034,
+    "cfg": {
+     "theta": 0.0,
+     "lam": 0.3,
+     "T": 64.0
+    },
+    "zysk_koniec": 19.769912166068877
+   },
+   {
+    "koniec": {
+     "pierwsze": 15.587461709881609,
+     "dalsze": 10.319617526255703,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "bpc_tekst": 0.9946710467338562,
+    "cfg": {
+     "theta": 0.0,
+     "lam": 0.3,
+     "T": 256.0
+    },
+    "zysk_koniec": 19.626861752234014
+   },
+   {
+    "koniec": {
+     "pierwsze": 20.259985839234044,
+     "dalsze": 14.294267959846184,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "bpc_tekst": 1.003306269645691,
+    "cfg": {
+     "theta": 2.0,
+     "lam": 0.05,
+     "T": 4.0
+    },
+    "zysk_koniec": 14.954337622881578
+   },
+   {
+    "koniec": {
+     "pierwsze": 20.406196907442062,
+     "dalsze": 14.243963999866198,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "bpc_tekst": 1.0024582147598267,
+    "cfg": {
+     "theta": 2.0,
+     "lam": 0.05,
+     "T": 16.0
+    },
+    "zysk_koniec": 14.80812655467356
+   },
+   {
+    "koniec": {
+     "pierwsze": 20.76373079754412,
+     "dalsze": 14.327967265099288,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "bpc_tekst": 1.0034693479537964,
+    "cfg": {
+     "theta": 2.0,
+     "lam": 0.05,
+     "T": 64.0
+    },
+    "zysk_koniec": 14.450592664571502
+   },
+   {
+    "koniec": {
+     "pierwsze": 20.90657910530766,
+     "dalsze": 14.36178394595782,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "bpc_tekst": 1.0040040016174316,
+    "cfg": {
+     "theta": 2.0,
+     "lam": 0.05,
+     "T": 256.0
+    },
+    "zysk_koniec": 14.307744356807962
+   },
+   {
+    "koniec": {
+     "pierwsze": 16.263028720983616,
+     "dalsze": 11.47566294663896,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "bpc_tekst": 1.092960238456726,
+    "cfg": {
+     "theta": 2.0,
+     "lam": 0.15,
+     "T": 4.0
+    },
+    "zysk_koniec": 18.951294741132006
+   },
+   {
+    "koniec": {
+     "pierwsze": 16.412562553646662,
+     "dalsze": 11.424032120456298,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "bpc_tekst": 1.0877283811569214,
+    "cfg": {
+     "theta": 2.0,
+     "lam": 0.15,
+     "T": 16.0
+    },
+    "zysk_koniec": 18.80176090846896
+   },
+   {
+    "koniec": {
+     "pierwsze": 16.85090262455245,
+     "dalsze": 11.563245687782764,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "bpc_tekst": 1.0886681079864502,
+    "cfg": {
+     "theta": 2.0,
+     "lam": 0.15,
+     "T": 64.0
+    },
+    "zysk_koniec": 18.363420837563172
+   },
+   {
+    "koniec": {
+     "pierwsze": 17.02277918731173,
+     "dalsze": 11.615367267032465,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "bpc_tekst": 1.0895977020263672,
+    "cfg": {
+     "theta": 2.0,
+     "lam": 0.15,
+     "T": 256.0
+    },
+    "zysk_koniec": 18.191544274803892
+   },
+   {
+    "koniec": {
+     "pierwsze": 13.622451211698353,
+     "dalsze": 9.762739775177712,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "bpc_tekst": 1.2729543447494507,
+    "cfg": {
+     "theta": 2.0,
+     "lam": 0.3,
+     "T": 4.0
+    },
+    "zysk_koniec": 21.591872250417268
+   },
+   {
+    "koniec": {
+     "pierwsze": 13.75665488038212,
+     "dalsze": 9.713323659201462,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "bpc_tekst": 1.2577564716339111,
+    "cfg": {
+     "theta": 2.0,
+     "lam": 0.3,
+     "T": 16.0
+    },
+    "zysk_koniec": 21.4576685817335
+   },
+   {
+    "koniec": {
+     "pierwsze": 14.270618208746116,
+     "dalsze": 9.918886978427569,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "bpc_tekst": 1.2568989992141724,
+    "cfg": {
+     "theta": 2.0,
+     "lam": 0.3,
+     "T": 64.0
+    },
+    "zysk_koniec": 20.943705253369508
+   },
+   {
+    "koniec": {
+     "pierwsze": 14.468809207280477,
+     "dalsze": 9.994309310714403,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "bpc_tekst": 1.258038878440857,
+    "cfg": {
+     "theta": 2.0,
+     "lam": 0.3,
+     "T": 256.0
+    },
+    "zysk_koniec": 20.745514254835143
+   }
+  ],
+  "M4": [
+   {
+    "po_nauce": {
+     "pierwsze": 35.146447601445836,
+     "dalsze": 24.371505990577862,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "koniec": {
+     "pierwsze": 35.14067034376688,
+     "dalsze": 24.364377694758588,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "bpc_tekst": 0.9761815071105957,
+    "koszt": {
+     "bajty": 220796,
+     "mac_na_znak": 18240
+    },
+    "zysk_po_nauce": 0.0678758606697869,
+    "zysk_koniec": 0.07365311834874433,
+    "metoda": "M4_statystyki",
+    "cfg": {
+     "omega": 1.0
+    },
+    "czas": 16.887462377548218
+   },
+   {
+    "po_nauce": {
+     "pierwsze": 33.45173720475965,
+     "dalsze": 22.56771725220916,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "koniec": {
+     "pierwsze": 33.944196607696846,
+     "dalsze": 23.26779116105987,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "bpc_tekst": 1.0387605428695679,
+    "koszt": {
+     "bajty": 220796,
+     "mac_na_znak": 18240
+    },
+    "zysk_po_nauce": 1.76258625735597,
+    "zysk_koniec": 1.270126854418777,
+    "metoda": "M4_statystyki",
+    "cfg": {
+     "omega": 30.0
+    },
+    "czas": 16.88986825942993
+   },
+   {
+    "po_nauce": {
+     "pierwsze": 35.498353112422045,
+     "dalsze": 26.374955212872592,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "koniec": {
+     "pierwsze": 37.03756897603453,
+     "dalsze": 24.26765148658383,
+     "n_pierw": 60,
+     "n_dalsze": 75
+    },
+    "bpc_tekst": 1.6805047988891602,
+    "koszt": {
+     "bajty": 220796,
+     "mac_na_znak": 18240
+    },
+    "zysk_po_nauce": -0.28402965030642235,
+    "zysk_koniec": -1.8232455139189057,
+    "metoda": "M4_statystyki",
+    "cfg": {
+     "omega": 1000.0
+    },
+    "czas": 16.80298089981079
+   }
+  ]
+ },
+ "wybor": {
+  "M1": {
+   "lr": 3e-05
+  },
+  "M2a": {
+   "lr": 3e-05,
+   "stare": true
+  },
+  "M2b": {
+   "lr": 3e-05,
+   "stare": false
+  },
+  "M3": {
+   "theta": 0.0,
+   "lam": 0.3,
+   "T": 4.0
+  },
+  "M4": {
+   "omega": 1.0
+  }
+ }
+}

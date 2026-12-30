@@ -1,0 +1,31 @@
+{
+ "nazwa": "imp_adam_m0_s1",
+ "siec": "imp",
+ "opt": "adam",
+ "mod": 0,
+ "seed": 1,
+ "szer": 192,
+ "parametry": 2918572,
+ "znaki": 200000000.0,
+ "kroki": 12434,
+ "czas": 317.8274710178375,
+ "bpc": 0.7253133231080197,
+ "aktywne_mlp": 52.06821413634463,
+ "impulsy_wej": [
+  205.93103616704386,
+  201.57218319524526,
+  224.78487634406505
+ ],
+ "energia_pJ": 1264464.0293626387,
+ "krzywa": [
+  {
+   "znaki": 20000000.0,
+   "bpc": 0.9852647026094234
+  },
+  {
+   "znaki": 50000000.0,
+   "bpc": 0.8526098119043494
+  }
+ ],
+ "probka": "\nOne day, a little girl named Lucy went to the store with her mom. They saw a big, friendly bear who was sad. Lucy wanted to help the bear, so they went to the bear.\nAt the store, Lucy found a big, yummy bear. The bear was kind to her. Lucy and her friend, Spot, had lots of fun. Soon, they could find the bear's family in the land. Lucy was so happy and said, \"Thank you, Tom.\"\nAt home, Lucy's mom gave her a new toy. It was a big, delicious bear. Lucy and Spot were very happy. They played together all day and had a great day.\n\nOne day, a nice man named Tom went out to play with his friends. They were very happy because he loved the park. They played in a big park near the park.\nAs they played, a big wind blew, and the rain fell down. Tom and his friends were scared. They did not know that the wind was just a bad journey. They told their friends about the sunshine and the big tree. They all wanted to take turns and they were safe.\nTom and his friends were happy. They all laughed and played"
+}

@@ -1,0 +1,17 @@
+{
+ "nazwa": "mod_d128_L4",
+ "preset": "modern",
+ "d": 128,
+ "L": 4,
+ "H": 2,
+ "parametry": 1311773,
+ "znaki": 200000000.0,
+ "kroki": 6217,
+ "tokeny": 50929664,
+ "czas": 200.11596131324768,
+ "kompilacja": true,
+ "bpc": 0.6249986331262407,
+ "znaki_na_token_val": 3.920031360250882,
+ "energia_pJ_ctx128": 1693086.86336,
+ "energia_pJ_ctx256": 1846894.6124800001
+}

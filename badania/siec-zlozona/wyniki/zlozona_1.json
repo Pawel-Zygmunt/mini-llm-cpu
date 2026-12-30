@@ -1,0 +1,63 @@
+{
+ "war": "zlozona",
+ "seed": 1,
+ "parametry": 4589664,
+ "krzywa": [
+  {
+   "znaki": 1000000.0,
+   "bpc": 2.5565309524536133,
+   "impulsy_na_krok": 179.494931,
+   "energia_pJ": 724875.1174681254,
+   "eta": 0.02236400544643402,
+   "alpha": -0.00232125842012465
+  },
+  {
+   "znaki": 3000000.0,
+   "bpc": 2.1894664764404297,
+   "impulsy_na_krok": 133.064886,
+   "energia_pJ": 536684.6810009738,
+   "eta": 0.020265702158212662,
+   "alpha": -0.013957693241536617
+  },
+  {
+   "znaki": 10000000.0,
+   "bpc": 1.8284188508987427,
+   "impulsy_na_krok": 116.30229,
+   "energia_pJ": 384682.1445863197,
+   "eta": 0.010446274653077126,
+   "alpha": -0.04489026591181755
+  },
+  {
+   "znaki": 30000000.0,
+   "bpc": 1.5655841827392578,
+   "impulsy_na_krok": 103.127003,
+   "energia_pJ": 219062.4831914858,
+   "eta": 0.00601865304633975,
+   "alpha": -0.10638727992773056
+  },
+  {
+   "znaki": 59998208,
+   "bpc": 1.4465407133102417,
+   "impulsy_na_krok": 103.119176,
+   "energia_pJ": 219045.84986502706,
+   "eta": 0.00372484652325511,
+   "alpha": -0.1303895115852356
+  }
+ ],
+ "imiona": {
+  "pierwsze": [
+   6.929151033266447,
+   2000
+  ],
+  "blisko": [
+   6.752879431056599,
+   9280
+  ],
+  "daleko": [
+   6.63007376087716,
+   2790
+  ]
+ },
+ "probka": "\n<KONIEC BAJKI>\nOnce upon a time, there was a big, shelly cal. The who was sad. But then, they saw a big tree with a strange still back because he had a little selfish rom to each other. They triendger share and careful for he igge. The bunny never had an idea. She said, \"Don't day, Lily. I was going, Leolise whee and Lily! The vash peard went to Tim. The dog wanted to seat the cake, and said, \"No, you can go here house safe into the pickesting.\"\nTom threw it to the park the dish and played together every fanger.\n\n<KONIEC BAJKI>\n\nOnce upon a",
+ "czas": 8997.015136003494
+}

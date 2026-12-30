@@ -1,0 +1,31 @@
+{
+ "nazwa": "imp_d192",
+ "siec": "imp",
+ "opt": "muon",
+ "mod": 0,
+ "seed": 0,
+ "szer": 192,
+ "parametry": 2918572,
+ "znaki": 200000000.0,
+ "kroki": 15225,
+ "czas": 339.20883202552795,
+ "bpc": 1.7245591447680138,
+ "aktywne_mlp": 28.45690354972308,
+ "impulsy_wej": [
+  269.69414662966057,
+  288.9149561356847,
+  256.5166485745581
+ ],
+ "energia_pJ": 1592835.1303761764,
+ "krzywa": [
+  {
+   "znaki": 20000000.0,
+   "bpc": 2.018314056642264
+  },
+  {
+   "znaki": 50000000.0,
+   "bpc": 1.9246850006198197
+  }
+ ],
+ "probka": "\n\n\n\nProvers richers from Pas Cartific.\n\nVery Republished Court V.\n\nGeneral Roggade Carthale.\n\nDent then, Hist. Holl.\n\nBOSSERVICE ON GLES\n\nIII. Ldds of Project Sall, Gracquity\n\n\n\n\nSUXT OF THE SEVENLY\n\n_Trust Anthony\n_World Burray RELIN_\n\nEXV. M.\n\nA Northern Salit\nTHE KNOWIE LETER\nSIR\nTHROVERAUNCE, AND\nA offician, Nassaders,\n\nAntirection, Pelbione\n\nTHE PAST\nAPONPHORD\nDINCAM.\n\nTHE WHATRICH POWARD DODE\n\nEXIX.\nPascular Tyrice,\nMond.\nP. GANS, A"
+}

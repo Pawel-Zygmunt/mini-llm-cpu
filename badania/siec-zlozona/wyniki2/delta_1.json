@@ -1,0 +1,62 @@
+{
+ "war": "delta",
+ "seed": 1,
+ "parametry": 1378763,
+ "krzywa": [
+  {
+   "znaki": 1000000.0,
+   "bpc": 2.56479479580212,
+   "aktywne_mlp": 767.9999986666239,
+   "frakcja_mlp": 0.9999999982638332,
+   "energia_pJ": 6612518.399999999
+  },
+  {
+   "znaki": 3000000.0,
+   "bpc": 1.8073549291694375,
+   "aktywne_mlp": 767.9329901890193,
+   "frakcja_mlp": 0.9999127476419521,
+   "energia_pJ": 6612518.399999999
+  },
+  {
+   "znaki": 10000000.0,
+   "bpc": 1.3609267783600163,
+   "aktywne_mlp": 763.9152559548571,
+   "frakcja_mlp": 0.9946813228578869,
+   "energia_pJ": 6612518.399999999
+  },
+  {
+   "znaki": 30000000.0,
+   "bpc": 1.1497763086133463,
+   "aktywne_mlp": 746.4929251069367,
+   "frakcja_mlp": 0.9719959962329905,
+   "energia_pJ": 6612518.399999999
+  },
+  {
+   "znaki": 59998208,
+   "bpc": 1.1505079393319866,
+   "aktywne_mlp": 743.1327945827601,
+   "frakcja_mlp": 0.9676208262796355,
+   "energia_pJ": 6612518.399999999
+  }
+ ],
+ "imiona": {
+  "pierwsze": [
+   6.663315079700435,
+   2000
+  ],
+  "blisko": [
+   7.110861147150893,
+   9280
+  ],
+  "daleko": [
+   7.197265878873694,
+   2790
+  ]
+ },
+ "probka": "\n<KONIEC BAJKI>\nOnce upon a timeanactaforfilixt.\nThe shopellizewatornd wisn antrge andilthinttingarow antoringestelfasted joughingeavo towed approngerinaline. Thelfiningninge, gentwing Tell wasteantingestingesting good so fringngor. Timmy nowined the careler and, and heares and dreamincomed.\nJach thoered like come and, and monthing in and wenting nothing. Tommy danced with thing and putting answing on thing. The closelly wenthed at undrendly and thing was in tremfrosand bear.\nSuddinant aearbult lesside the car taled to explice",
+ "czas": 64.54561495780945,
+ "energia_transformer": {
+  "ctx128": 6866879.999999999,
+  "ctx2048": 17041344.0
+ }
+}

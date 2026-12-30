@@ -1,0 +1,63 @@
+{
+ "war": "lif_hebb_kara",
+ "seed": 1,
+ "parametry": 1246304,
+ "krzywa": [
+  {
+   "znaki": 1000000.0,
+   "bpc": 2.681878089904785,
+   "impulsy_na_krok": 123.18001,
+   "energia_pJ": 260654.06866424013,
+   "eta": 0.02197004295885563,
+   "alpha": -0.0027905101887881756
+  },
+  {
+   "znaki": 3000000.0,
+   "bpc": 2.298964262008667,
+   "impulsy_na_krok": 100.319968,
+   "energia_pJ": 211965.6086631689,
+   "eta": 0.018205665051937103,
+   "alpha": -0.017547737807035446
+  },
+  {
+   "znaki": 10000000.0,
+   "bpc": 1.922454595565796,
+   "impulsy_na_krok": 90.220054,
+   "energia_pJ": 190753.91047918666,
+   "eta": 0.010033320635557175,
+   "alpha": -0.06166236102581024
+  },
+  {
+   "znaki": 30000000.0,
+   "bpc": 1.6701011657714844,
+   "impulsy_na_krok": 85.967829,
+   "energia_pJ": 181878.3726529759,
+   "eta": 0.007203684188425541,
+   "alpha": -0.1600894033908844
+  },
+  {
+   "znaki": 59998208,
+   "bpc": 1.548677921295166,
+   "impulsy_na_krok": 89.618488,
+   "energia_pJ": 189496.30385786554,
+   "eta": 0.004902471322566271,
+   "alpha": -0.201492041349411
+  }
+ ],
+ "imiona": {
+  "pierwsze": [
+   6.794748973577283,
+   2000
+  ],
+  "blisko": [
+   6.624017601487666,
+   9280
+  ],
+  "daleko": [
+   6.58562853755396,
+   2790
+  ]
+ },
+ "probka": "\n<KONIEC BAJKI>\nOnce upon a time there was a little cat. The bird looked sad. She wanted to share the boat to help.\nOne day, the bear played and out the little girl named Mia. The bird was very sangged something cat. The cat said, \"I want to me picture the lum. You should share day!\"\nLily and Tim played with a beautiful flowers and comface. He said Tim and smile flowers and that every day and hell to the little but of his friend. The pired became with her - his mort anymore sing the bear some when she was thrown to the car. Sh",
+ "czas": 3815.4125401973724
+}

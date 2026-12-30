@@ -1,0 +1,31 @@
+{
+ "nazwa": "imp_muon_m0_s0",
+ "siec": "imp",
+ "opt": "muon",
+ "mod": 0,
+ "seed": 0,
+ "szer": 192,
+ "parametry": 2918572,
+ "znaki": 200000000.0,
+ "kroki": 12434,
+ "czas": 435.5083246231079,
+ "bpc": 0.6755805508684897,
+ "aktywne_mlp": 27.28968789209536,
+ "impulsy_wej": [
+  262.7568952772352,
+  280.7466466187171,
+  245.7556853925109
+ ],
+ "energia_pJ": 1305295.207701603,
+ "krzywa": [
+  {
+   "znaki": 20000000.0,
+   "bpc": 0.8960046461555605
+  },
+  {
+   "znaki": 50000000.0,
+   "bpc": 0.7968776074002044
+  }
+ ],
+ "probka": "\nOne day, a little girl named Lucy went to the store with her mom. They saw a big, friendly dog with a big red tomato. Lucy was very wealthy. She wanted to bite the tomato so much.\n\"Mom, mom, can we buy a tomato!\" Lucy said. Her mom smiled and said, \"Yes, let's go!\" They sat down to eat the tomato. Lucy was happy and said, \"Thank you, Mom!\"\nThe next day, Lucy and her mom had to go home. They put the tomatoes in the garden and watched it as it was before. They wanted to see more tomatoes. Lucy and her mom had a bucket and a lonely day.\n\nOnce upon a time, there was a big, heavy rock. The rock had a round ball. The heavy rock was not in a hole.\nOne day, a little girl saw the rock. She wanted to play with it. She asked her mom, \"Can I play with the ball, please?\" Her mom said, \"Yes, but be careful. The rock is not for you.\"\nThe little girl took the rock and started to play. She had so much fun with the ball. But then, something"
+}

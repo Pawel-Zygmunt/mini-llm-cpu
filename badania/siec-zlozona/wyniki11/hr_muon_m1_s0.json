@@ -1,0 +1,31 @@
+{
+ "nazwa": "hr_muon_m1_s0",
+ "siec": "hr",
+ "opt": "muon",
+ "mod": 1,
+ "seed": 0,
+ "szer": 192,
+ "parametry": 2125950,
+ "znaki": 200000000.0,
+ "kroki": 12434,
+ "czas": 449.4021489620209,
+ "bpc": 0.6073190292781651,
+ "aktywne_mlp": 140.59911125052278,
+ "impulsy_wej": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "energia_pJ": 2588296.02816,
+ "krzywa": [
+  {
+   "znaki": 20000000.0,
+   "bpc": 0.8511688123630857
+  },
+  {
+   "znaki": 50000000.0,
+   "bpc": 0.7356026751797337
+  }
+ ],
+ "probka": "\nOne day, a little girl named Mia went to the store with her mom. They wanted to buy bricks for Mia. Mia was very happy to help. Her mom gave her a big box of bricks with them. Mia was so happy to help.\nMia and her mom went to the store to buy pretty bricks. Mia saw many bricks and asked her mom if she could buy them. Her mom said yes, but they would be careful. Mia felt anxious because she had never had to buy a bricks.\nMia's mom helped her put the bricks in a big bag. They went to the store and got the bricks. Mia was careful not to get too hot. Her mom took the bricks and gave Mia a big hug. Mia was proud of her mom, and she knew she would always be careful with bricks.\n\nOnce upon a time, there was a girl named Lily. She had a big room with many books. Lily loved to read books. One day, she saw a big bookshelf. The big bookshelf had many books on it.\nLily asked her mom, \"Can I read this book with my book?\" Her mom said, \"No,"
+}

@@ -1,0 +1,53 @@
+{
+ "war": "tanh",
+ "seed": 1,
+ "parametry": 1244255,
+ "krzywa": [
+  {
+   "znaki": 1000000.0,
+   "bpc": 2.638200521469116,
+   "impulsy_na_krok": 0.0,
+   "energia_pJ": 5270937.6
+  },
+  {
+   "znaki": 3000000.0,
+   "bpc": 1.9256905317306519,
+   "impulsy_na_krok": 0.0,
+   "energia_pJ": 5270937.6
+  },
+  {
+   "znaki": 10000000.0,
+   "bpc": 1.6312270164489746,
+   "impulsy_na_krok": 0.0,
+   "energia_pJ": 5270937.6
+  },
+  {
+   "znaki": 30000000.0,
+   "bpc": 1.6027990579605103,
+   "impulsy_na_krok": 0.0,
+   "energia_pJ": 5270937.6
+  },
+  {
+   "znaki": 59998208,
+   "bpc": 1.2591015100479126,
+   "impulsy_na_krok": 0.0,
+   "energia_pJ": 5270937.6
+  }
+ ],
+ "imiona": {
+  "pierwsze": [
+   6.917146497395821,
+   2000
+  ],
+  "blisko": [
+   6.941419424341112,
+   9280
+  ],
+  "daleko": [
+   6.9899461270613745,
+   2790
+  ]
+ },
+ "probka": "\n<KONIEC BAJKI>\nOnce upon a time there was a little girl named Lily. She lived in a big forest. He saw a big white cat. The teddy bear saw a big out of their hands and tried again. Mia put the room for share and careful with a big mess, but she put on his slue swim until me and daddy, and had a great time.\nMax went to the flower. They wanted to pretend they knocked it with her mom and dad and said, \"Yes, let's see how it was done by a bug. It's stay for you, the frust you get you pick and your penny snake. It was a tape't sail",
+ "czas": 365.67078828811646
+}

@@ -1,0 +1,63 @@
+{
+ "war": "lif_hebb_kara",
+ "seed": 0,
+ "parametry": 1246304,
+ "krzywa": [
+  {
+   "znaki": 1000000.0,
+   "bpc": 2.679300308227539,
+   "impulsy_na_krok": 123.193158,
+   "energia_pJ": 260682.34259481166,
+   "eta": 0.0220461655408144,
+   "alpha": -0.003224626649171114
+  },
+  {
+   "znaki": 3000000.0,
+   "bpc": 2.296116590499878,
+   "impulsy_na_krok": 99.329685,
+   "energia_pJ": 209877.7111494793,
+   "eta": 0.0179421566426754,
+   "alpha": -0.018031692132353783
+  },
+  {
+   "znaki": 10000000.0,
+   "bpc": 1.8947888612747192,
+   "impulsy_na_krok": 87.852831,
+   "energia_pJ": 185808.8630729431,
+   "eta": 0.008635417558252811,
+   "alpha": -0.0631917417049408
+  },
+  {
+   "znaki": 30000000.0,
+   "bpc": 1.6586726903915405,
+   "impulsy_na_krok": 85.458606,
+   "energia_pJ": 180817.6693977169,
+   "eta": 0.0064520807936787605,
+   "alpha": -0.16193455457687378
+  },
+  {
+   "znaki": 59998208,
+   "bpc": 1.5215123891830444,
+   "impulsy_na_krok": 88.236548,
+   "energia_pJ": 186609.74969026065,
+   "eta": 0.005105514079332352,
+   "alpha": -0.20506295561790466
+  }
+ ],
+ "imiona": {
+  "pierwsze": [
+   6.827000168968923,
+   2000
+  ],
+  "blisko": [
+   6.690914329008504,
+   9280
+  ],
+  "daleko": [
+   6.634760925577333,
+   2790
+  ]
+ },
+ "probka": "\n<KONIEC BAJKI>\nOnce upon a time there was a little girl named Lily. She had a big boow friends and walk to swim. She went back to the pieceles could just like what they played with the park. She noted the beach angeds. Tom saw them, the dog was so happy and pust to beday?\" Sue dadked up anymad girted to like the sunshed and saw a big and went to the toy. One day, they found a pretty that everyone loved to play with this things. One day, the bug think wings and mades were amaze to see anying at the can being great at the big r",
+ "czas": 3808.161648273468
+}

@@ -1,0 +1,62 @@
+{
+ "war": "delta_imp",
+ "seed": 0,
+ "parametry": 1378763,
+ "krzywa": [
+  {
+   "znaki": 1000000.0,
+   "bpc": 2.583690514869691,
+   "aktywne_mlp": 25.514901476847257,
+   "frakcja_mlp": 0.033222527964644866,
+   "energia_pJ": 4590852.524925597
+  },
+  {
+   "znaki": 3000000.0,
+   "bpc": 1.9969414126696179,
+   "aktywne_mlp": 18.447701659786446,
+   "frakcja_mlp": 0.024020444869513602,
+   "energia_pJ": 4587188.888540433
+  },
+  {
+   "znaki": 10000000.0,
+   "bpc": 1.5811582833353455,
+   "aktywne_mlp": 15.13969613694305,
+   "frakcja_mlp": 0.019713146011644596,
+   "energia_pJ": 4585474.0184773905
+  },
+  {
+   "znaki": 30000000.0,
+   "bpc": 1.418646427003721,
+   "aktywne_mlp": 13.034348432483172,
+   "frakcja_mlp": 0.0169718078547958,
+   "energia_pJ": 4584382.606227399
+  },
+  {
+   "znaki": 59998208,
+   "bpc": 1.4903036527891897,
+   "aktywne_mlp": 13.15101416578664,
+   "frakcja_mlp": 0.017123716361701354,
+   "energia_pJ": 4584443.085743544
+  }
+ ],
+ "imiona": {
+  "pierwsze": [
+   7.030864577280357,
+   2000
+  ],
+  "blisko": [
+   7.453954914775436,
+   9280
+  ],
+  "daleko": [
+   7.416927673758465,
+   2790
+  ]
+ },
+ "probka": "\n<KONIEC BAJKI>\nOnce upon a time lig pold.\nOn thores wor hap towasheristood coop, top whapplets to peer a bigges. Amomoom jumbrore, she beefled to plash light whel openest told. Amby games ar the noil of gouseececage, how ther themmate, shapemomage.\nAntilly the waite feal? Amother foot, therjey got sad solfer the shold and look vail.\nThey wet top courousue found more soft brothes offe tool of sommy or though. Thenk the knight washe washie of theirsecoury a- how, shoppine to spot there pay of therls. And of the tigert went, a l",
+ "czas": 66.2546215057373,
+ "energia_transformer": {
+  "ctx128": 6866879.999999999,
+  "ctx2048": 17041344.0
+ }
+}

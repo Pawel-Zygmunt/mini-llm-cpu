@@ -1,0 +1,65 @@
+{
+ "war": "transformer",
+ "seed": 0,
+ "parametry": 1396127,
+ "krzywa": [
+  {
+   "znaki": 1000000.0,
+   "bpc": 2.7816576957702637,
+   "impulsy_na_krok": null,
+   "energia_pJ": 6866879.999999999
+  },
+  {
+   "znaki": 3000000.0,
+   "bpc": 1.860870361328125,
+   "impulsy_na_krok": null,
+   "energia_pJ": 6866879.999999999
+  },
+  {
+   "znaki": 10000000.0,
+   "bpc": 1.4321544170379639,
+   "impulsy_na_krok": null,
+   "energia_pJ": 6866879.999999999
+  },
+  {
+   "znaki": 30000000.0,
+   "bpc": 1.204818606376648,
+   "impulsy_na_krok": null,
+   "energia_pJ": 6866879.999999999
+  },
+  {
+   "znaki": 60000000.0,
+   "bpc": 1.0902502536773682,
+   "impulsy_na_krok": null,
+   "energia_pJ": 6866879.999999999
+  },
+  {
+   "znaki": 100000000.0,
+   "bpc": 1.0107673406600952,
+   "impulsy_na_krok": null,
+   "energia_pJ": 6866879.999999999
+  },
+  {
+   "znaki": 199999488,
+   "bpc": 0.9285343289375305,
+   "impulsy_na_krok": null,
+   "energia_pJ": 6866879.999999999
+  }
+ ],
+ "imiona": {
+  "pierwsze": [
+   8.59545198712463,
+   2000
+  ],
+  "blisko": [
+   8.146960343310852,
+   9280
+  ],
+  "daleko": [
+   8.600440060015346,
+   2790
+  ]
+ },
+ "probka": "\n<KONIEC BAJKI>\nOnce upon a time there was a little girl called Mary who was very weak. She showed her mom the garage with her friends to help her friends.\nWhile they were tidy, Lily saw a little girl named Sally. She had a very good thing to deliver her mommy. She wanted to chop Max, so she went to show her mommy how to play the ship was. Max said, \"Hi, Max! What are you doing today? We love to make you feel better. Can you help me find my way back home?\"\nThe little mouse said, \"Yes, please!\" The man looked at the tape and sa",
+ "czas": 459.4943563938141
+}

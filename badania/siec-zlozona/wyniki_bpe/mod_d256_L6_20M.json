@@ -1,0 +1,17 @@
+{
+ "nazwa": "mod_d256_L6_20M",
+ "preset": "modern",
+ "d": 256,
+ "L": 6,
+ "H": 4,
+ "parametry": 5773361,
+ "znaki": 20000000.0,
+ "kroki": 621,
+ "tokeny": 5087232,
+ "czas": 30.628159999847412,
+ "kompilacja": true,
+ "bpc": 0.7028157652170537,
+ "znaki_na_token_val": 3.920031360250882,
+ "energia_pJ_ctx128": 7236173.94688,
+ "energia_pJ_ctx256": 7697597.19424
+}

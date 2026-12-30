@@ -1,0 +1,245 @@
+<!doctype html><html lang="pl"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>NC3 · Pamięć imienia</title><style>body{font:17px/1.58 system-ui;background:#edf3f4;color:#142d40;margin:0}article{max-width:1000px;padding:4% 5%;background:#fff;margin:2% auto;border-top:7px solid #046e66}h1{font-size:clamp(32px,5vw,51px);line-height:1.08;letter-spacing:-.04em}h2{border-top:1px solid #d5dee4;margin:2em 0 .6em;padding-top:1.1em;line-height:1.2;font-size:1.35em}header{color:#006e67;font-size:.8em;font-weight:750;letter-spacing:1px}h1+p{font-size:1.15em}table{width:100%;border-collapse:collapse;font-size:.87em}th,td{text-align:right;font-variant-numeric:tabular-nums;padding:.7em .65em;white-space:nowrap}td:first-child,th:first-child{text-align:left}th{background:#173449;color:white}tr:nth-child(even){background:#eff5f5}td{border-bottom:1px solid #d5dee4}.scroll{overflow:auto}figure{background:#f4f7f8;margin:2em 0;padding:1.25em}figure>div{color:#406072;font-size:.86em}section{display:grid;grid-template-columns:63px 1fr 64px;gap:12px;align-items:center;font-size:.9em;margin:.75em 0}.track{background:#dde7ee;position:relative}.track div{height:16px;background:#08776b}.track:after{content:'';position:absolute;top:-3px;height:22px;border-right:2px solid #9a462c;left:12.5%}section b{text-align:right}a{color:#006e67}li{margin:.5em 0}@media(max-width:640px){article{margin:0;padding:22px 14px}body{font-size:16px}figure{padding:.75em}section{gap:7px;font-size:.8em}}@media print{body{font-size:10pt;background:white}article{margin:0;padding:0}figure,table{break-inside:avoid}h2{break-after:avoid}.scroll{overflow:visible}*{print-color-adjust:exact}}</style><article><header>NEURO CHIP　/　30.12.2026　·　RTX 5090</header><h1>NC3 · Czy szybka sieć pamięta imię?</h1>
+<p><strong>Pamięć KV przeszła zapisane progi średnio, ale wynik zależał od startu treningu.</strong> Przy 8192 znakach przerwy trzy osobne treningi dały <strong>50,0%, 12,5% i 97,9%</strong>. Pamięć Hebba pozostała na poziomie zgadywania. Nie ma podstaw do ogólnego wniosku, że ten model wygrywa z transformerami.</p>
+<figure><b>Ta sama metoda KV, trzy treningi</b><div>Trafność po 8192 znakach przerwy · linia oznacza 12,5% przy zgadywaniu</div><section><span>Start 1</span><div class="track"><div style="width:50.0%"></div></div><b>50,0%</b></section><section><span>Start 2</span><div class="track"><div style="width:12.5%"></div></div><b>12,5%</b></section><section><span>Start 3</span><div class="track"><div style="width:97.91666865348816%"></div></div><b>97,9%</b></section></figure><h2>Trafność wyboru imienia</h2>
+<p>W każdej kolumnie podaję procent poprawnych odpowiedzi i odchylenie standardowe między trzema treningami w punktach procentowych. Po usunięciu faktu każda metoda uzyskała 12,5% na każdym dystansie.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Metoda</th>
+<th style="text-align: right;">128</th>
+<th style="text-align: right;">512</th>
+<th style="text-align: right;">2048</th>
+<th style="text-align: right;">8192 znaków</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MLP bez pamięci</td>
+<td style="text-align: right;">12,5 ± 0</td>
+<td style="text-align: right;">12,5 ± 0</td>
+<td style="text-align: right;">12,5 ± 0</td>
+<td style="text-align: right;">12,5 ± 0</td>
+</tr>
+<tr>
+<td>Transformer 32</td>
+<td style="text-align: right;">12,5 ± 0</td>
+<td style="text-align: right;">12,5 ± 0</td>
+<td style="text-align: right;">12,5 ± 0</td>
+<td style="text-align: right;">12,5 ± 0</td>
+</tr>
+<tr>
+<td>Transformer z pełną uwagą</td>
+<td style="text-align: right;">28,8 ± 28,3</td>
+<td style="text-align: right;">25,7 ± 22,4</td>
+<td style="text-align: right;">13,9 ± 2,4</td>
+<td style="text-align: right;">12,5 ± 0</td>
+</tr>
+<tr>
+<td>MLP + Hebb</td>
+<td style="text-align: right;">13,0 ± 0,5</td>
+<td style="text-align: right;">12,5 ± 0</td>
+<td style="text-align: right;">12,7 ± 0,3</td>
+<td style="text-align: right;">12,5 ± 0</td>
+</tr>
+<tr>
+<td><strong>MLP + KV, k=1</strong></td>
+<td style="text-align: right;"><strong>54,0 ± 44,2</strong></td>
+<td style="text-align: right;"><strong>54,2 ± 43,9</strong></td>
+<td style="text-align: right;"><strong>53,8 ± 43,4</strong></td>
+<td style="text-align: right;"><strong>53,5 ± 42,8</strong></td>
+</tr>
+<tr>
+<td>KV, k=2</td>
+<td style="text-align: right;">54,2 ± 43,9</td>
+<td style="text-align: right;">54,2 ± 43,9</td>
+<td style="text-align: right;">53,8 ± 43,4</td>
+<td style="text-align: right;">53,5 ± 42,8</td>
+</tr>
+<tr>
+<td>KV, k=3</td>
+<td style="text-align: right;">54,2 ± 43,9</td>
+<td style="text-align: right;">54,2 ± 43,9</td>
+<td style="text-align: right;">53,8 ± 43,4</td>
+<td style="text-align: right;">53,5 ± 42,8</td>
+</tr>
+<tr>
+<td>KV, k=4</td>
+<td style="text-align: right;">54,2 ± 43,9</td>
+<td style="text-align: right;">54,2 ± 43,9</td>
+<td style="text-align: right;">53,8 ± 43,4</td>
+<td style="text-align: right;">53,5 ± 42,8</td>
+</tr>
+</tbody>
+</table></div>
+<p>Na każdym z 24 fragmentów tła podmieniałem wyłącznie X w „my name is X ” i pytałem „what is my name ”. Odległość oznacza liczbę znaków wypełnienia. Wybór spośród ośmiu znanych imion, po 192 pytania na dystans i start. W wariancie bez faktu identycznemu pytaniu przypadały kolejno wszystkie etykiety, więc 12,5% wynika też z konstrukcji testu. To <strong>jeden nadzorowany fakt</strong>. Nie sprawdzałem swobodnej rozmowy, nowych imion ani wielu niezależnych powiązań.</p>
+<h2>Jakość tekstu i czas RTX 5090</h2>
+<p>BPC oznacza bity na znak, mniej znaczy lepiej. Czas w µs na znak. Kolumna „Blok” obejmuje cały tekst długości 8192 od zera, podzielony przez liczbę znaków. „Krok” to jedna prognoza z gotową historią na pozycji 8192. Trening obejmuje oba zadania. Czasy dotyczą współdzielonej karty.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Model</th>
+<th style="text-align: right;">BPC ± odch.</th>
+<th style="text-align: right;">Trening</th>
+<th style="text-align: right;">Blok</th>
+<th style="text-align: right;">Krok</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MLP</td>
+<td style="text-align: right;">2,3520 ± 0,0044</td>
+<td style="text-align: right;">0,125</td>
+<td style="text-align: right;">0,045</td>
+<td style="text-align: right;">23,8</td>
+</tr>
+<tr>
+<td>Transformer 32</td>
+<td style="text-align: right;">2,2865 ± 0,0072</td>
+<td style="text-align: right;">0,280</td>
+<td style="text-align: right;">0,089</td>
+<td style="text-align: right;">100,1</td>
+</tr>
+<tr>
+<td>Transformer z pełną uwagą</td>
+<td style="text-align: right;">4,7386 ± 0,1216</td>
+<td style="text-align: right;">0,298</td>
+<td style="text-align: right;">0,704</td>
+<td style="text-align: right;">2352,4</td>
+</tr>
+<tr>
+<td>MLP + Hebb</td>
+<td style="text-align: right;">2,3562 ± 0,0156</td>
+<td style="text-align: right;">0,247</td>
+<td style="text-align: right;">0,372</td>
+<td style="text-align: right;">41,7</td>
+</tr>
+<tr>
+<td>MLP + KV, k=1</td>
+<td style="text-align: right;">2,3363 ± 0,0009</td>
+<td style="text-align: right;">0,240</td>
+<td style="text-align: right;">0,599</td>
+<td style="text-align: right;">114,1</td>
+</tr>
+<tr>
+<td>KV, k=2</td>
+<td style="text-align: right;">2,3363 ± 0,0010</td>
+<td style="text-align: right;">0,240</td>
+<td style="text-align: right;">0,563</td>
+<td style="text-align: right;">113,8</td>
+</tr>
+<tr>
+<td>KV, k=3</td>
+<td style="text-align: right;">2,3362 ± 0,0010</td>
+<td style="text-align: right;">0,240</td>
+<td style="text-align: right;">0,613</td>
+<td style="text-align: right;">119,9</td>
+</tr>
+<tr>
+<td>KV, k=4</td>
+<td style="text-align: right;">2,3362 ± 0,0010</td>
+<td style="text-align: right;">0,240</td>
+<td style="text-align: right;">0,560</td>
+<td style="text-align: right;">108,9</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Ważna kontrola czasu.</strong> W pierwszej implementacji transformera dopisywanie do historii kopiowało całe tablice. W dodatkowym pomiarze z gotowym buforem i obliczeniami uwagi dla jednego zapytania transformer potrzebował 126,9 ± 6,8 µs. KV po uproszczeniu wyboru najlepszego wpisu i zapisaniu wag bramki potrzebował 43,7 ± 3,1 µs. To <strong>2,91×</strong> na korzyść KV. Pierwotne 20,6× zawyża korzyść architektury. W obu wersjach na sprawdzonym kroku największa zmiana prawdopodobieństwa była mniejsza niż 0,000002.</p>
+<p><strong>Ważna kontrola jakości.</strong> Pełny transformer trenował na 512 znakach. Przy zerowaniu stanu co 512 znaków ten sam tekst kosztował go <strong>2,232 BPC</strong> wobec 2,341 dla KV. Na blokach 8192 jego wynik pogorszył się do 4,739. Test powyżej 512 mierzy zdolność wyjścia poza długość treningową. Nie jest porównaniem z transformerem trenowanym na 8192 znakach. Również krótki transformer lepiej od KV przewidywał zwykły tekst.</p>
+<h2>Werdykt według PLAN.md</h2>
+<ul>
+<li><strong>KV, k=1 spełnia progi na średnich.</strong> Zysk nad MLP wyniósł 41,3 i 41,0 pkt proc. na obu dalekich dystansach przy wymaganych 20. BPC spadło o 0,016 przy dopuszczalnym wzroście o 0,020. Kryterium względem długiego transformera także zaliczone, nawet po poprawie szybkości. Względem krótkiego transformera strata 0,050 BPC przekracza taki sam limit. Większe k nie dało istotnej praktycznie poprawy.</li>
+<li><strong>Hebb odpada.</strong> BPC pozostało w limicie, lecz przy 8192 nie było zysku w odtwarzaniu imienia.</li>
+<li><strong>Ryzyko niestabilności.</strong> Na 8192 znakach kolejne starty KV bezbłędnie obsłużyły wszystkie osiem zamian imienia na 0, 0 i 20 spośród 24 teł. Wybrany wpis obejmował fragment imienia w 38%, 0% i 98% przypadków. Dodatkowe zdanie „her name is Y ” w środku tekstu obniżyło średnią trafność z 53,5% do 43,2%. Te kontrole dodano po teście. Priorytetem jest stabilne uczenie wyszukiwania i rozdzielanie faktów dotyczących różnych osób.</li>
+</ul>
+<h2>Model energii chipa</h2>
+<p>Szacunki w µJ na znak z gotową historią oraz na znak treningowy w różniczkowalnej wersji z blokami 512. To hipotetyczny układ hybrydowy z lokalną pamięcią. <strong>Brak fizycznego pomiaru.</strong> Wartości są scenariuszem kosztów gęstych operacji. Te warianty NC2 nie generują zdarzeń 0/1 w warstwach ukrytych.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Model</th>
+<th style="text-align: right;">Krok 128</th>
+<th style="text-align: right;">Krok 512</th>
+<th style="text-align: right;">Krok 2048</th>
+<th style="text-align: right;">Krok 8192</th>
+<th style="text-align: right;">Trening</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MLP</td>
+<td style="text-align: right;">5,28</td>
+<td style="text-align: right;">5,28</td>
+<td style="text-align: right;">5,28</td>
+<td style="text-align: right;">5,28</td>
+<td style="text-align: right;">15,58</td>
+</tr>
+<tr>
+<td>Transformer 32</td>
+<td style="text-align: right;">5,42</td>
+<td style="text-align: right;">5,42</td>
+<td style="text-align: right;">5,42</td>
+<td style="text-align: right;">5,42</td>
+<td style="text-align: right;">15,89</td>
+</tr>
+<tr>
+<td>Transformer z pełną uwagą</td>
+<td style="text-align: right;">6,09</td>
+<td style="text-align: right;">8,77</td>
+<td style="text-align: right;">19,48</td>
+<td style="text-align: right;">62,32</td>
+<td style="text-align: right;">20,91</td>
+</tr>
+<tr>
+<td>Hebb</td>
+<td style="text-align: right;">5,36</td>
+<td style="text-align: right;">5,36</td>
+<td style="text-align: right;">5,36</td>
+<td style="text-align: right;">5,36</td>
+<td style="text-align: right;">16,52</td>
+</tr>
+<tr>
+<td>KV, k=1</td>
+<td style="text-align: right;">5,38</td>
+<td style="text-align: right;">5,47</td>
+<td style="text-align: right;">5,81</td>
+<td style="text-align: right;">7,20</td>
+<td style="text-align: right;">16,52</td>
+</tr>
+<tr>
+<td>KV, k=2</td>
+<td style="text-align: right;">5,38</td>
+<td style="text-align: right;">5,47</td>
+<td style="text-align: right;">5,83</td>
+<td style="text-align: right;">7,26</td>
+<td style="text-align: right;">16,52</td>
+</tr>
+<tr>
+<td>KV, k=3</td>
+<td style="text-align: right;">5,38</td>
+<td style="text-align: right;">5,47</td>
+<td style="text-align: right;">5,84</td>
+<td style="text-align: right;">7,32</td>
+<td style="text-align: right;">16,52</td>
+</tr>
+<tr>
+<td>KV, k=4</td>
+<td style="text-align: right;">5,38</td>
+<td style="text-align: right;">5,48</td>
+<td style="text-align: right;">5,86</td>
+<td style="text-align: right;">7,38</td>
+<td style="text-align: right;">16,52</td>
+</tr>
+</tbody>
+</table></div>
+<p>KV wciąż sprawdza wszystkie klucze. Koszt rośnie wraz z historią, nawet dla k=1. Przy 8192 pozycjach stan Hebba zajmuje 1 KiB, zewnętrzna pamięć KV 1,03125 MiB, a historia pełnej uwagi dwóch warstw 16 MiB w FP32. To sam stan pamięci, bez wag i buforów. Szacunek treningu jest szczególnie niepewny. Założenia, źródła i instrukcja odtworzenia są w README.md.</p>
+<h2>Szczegóły pomiaru</h2>
+<p>Ponowny trening od zera na <a href="https://github.com/karpathy/char-rnn/blob/master/data/tinyshakespeare/input.txt">Tiny Shakespeare</a> z tym samym alfabetem, podziałem i bazowymi architekturami co NC2. To osobny eksperyment. 953 622 znaki treningowe, część walidacyjna niewykorzystana, 52 980 znaków w części testowej. Do BPC wzięto 49 152 prognozy w sześciu blokach. Okna tła mogą na siebie nachodzić. Rozrzut pochodzi z trzech inicjalizacji i porządków danych, nie z trzech niezależnych korpusów. Przykłady treningowe są losowane z powtórzeniami, 9300 pytań na start i 4 761 600 celów językowych. Wszystkie modele na danym ziarnie dostają te same przykłady. Nie przekazujemy sieci pozycji imienia. Pytanie zawsze kończy się w stałym miejscu treningowego bloku. W teście 32 znaki przed faktem, potem 17 znaków zapisu, wypełnienie i 16 znaków pytania. Łącznie przy najdłuższej przerwie 8257 znaków.</p>
+<ul>
+<li>MLP 412 411 parametrów, Hebb i KV po 417 532, TF32 408 867, długi TF 404 771. Każdy ma klasyfikator 8 odpowiedzi i wyjście 27 znaków. Krótki transformer używa stałych granic bloków 32 znaków w teście językowym i ostatnich 32 przy pytaniu. MLP ma okno przesuwne. Pole end_bpc porównuje pozycje z pełnym oknem 32. Pełny transformer ma dwie warstwy uwagi po cztery głowy, RoPE, wszystkie wcześniejsze pozycje w obrębie bloku. Podczas oceny na 8192 pozycjach nie zmieniano kodowania pozycji.</li>
+<li>W MLP z pamięcią uczona projekcja tworzy z każdego lokalnego wektora zapytanie q, klucz k, wartość v i bramkę g. Bramka po sigmoidalnej transformacji jest w zakresie 0–1. Hebb aktualizuje macierz S według wzoru S(t) = exp(−1/8192) S(t−1) + g(t) k(t) v(t)ᵀ. Odczyt qᵀS/4 jest normalizowany i dołączany do reprezentacji lokalnej. Do nauki zastosowano równoważny zapis macierzowy z maską przyczynową. Ocena strumieniowa aktualizuje stan. KV porządkuje wszystkie dotychczasowe wpisy według qᵀk/4 + log(g) i sumuje wartości z wagami softmax. Trening miękki, wybór k w czasie oceny z tych samych wag. Dla k=1 odczyt jest pojedynczą wartością. Przy prognozie kolejnego znaku wpis bieżący już jest znany. Odczyt jest uczony na obu zadaniach. Układ nie ma osobnej lokalnej uwagi i wspólnego softmaxu znanych z innej architektury.</li>
+<li>Pomiar GPU. Trening BF16 z parametrami FP32, koszt na 9 523 200 przetworzonych znaków na start, z pominięciem rozgrzewki, przygotowania danych i ewaluacji. Ocena FP32. Mediana pięciu serii CUDA Graph na ziarno, następnie średnia trzech median. Krok na gotowym stanie i przeliczenie pełnego bloku kończą się prawdopodobieństwami znaków. Bez próbkowania i transferu do hosta. Na granicach głównych serii odnotowano także inne procesy GPU. Nie przypisujemy im energii z licznika karty. W kontroli fast.py oba warianty zmierzono ponownie w zbliżonych warunkach, obok siebie. Porównanie pojedynczego kroku weryfikuje prawdopodobieństwa na tych wejściach, nie gwarantuje identyczności dla remisów w rankingu KV.</li>
+<li>Kontrole dodatkowe po teście. Dzielimy te same cele językowe na 96 bloków po 512. Dla KV sprawdzamy, czy okno wybranego wpisu zachodzi na choć jedną z pięciu liter faktu. W drugiej próbie wpisujemy na pozycji 4096 zdanie o innej osobie, z imieniem stałym dla danego tła i ziarna. Może ono przypadkiem być takie samo jak imię docelowe. Kontrole nie zmieniają progów.</li>
+</ul>
+<h2>Energia · jawne założenia z NC1</h2>
+<p>Wszystkie stałe są przybliżeniami projektowymi. Macierze liczę gęsto. Na podstawie <a href="https://twins.ee.nctu.edu.tw/courses/ca_23/class%20note/CA_lec01-chapter%201-Fundamentals.pdf#page=42">zestawienia Horowitza, 45 nm</a> przyjmuję 4,6 pJ za mnożenie z dodawaniem, 0,9 pJ za operację pomocniczą i 5 pJ za odczyt lub zapis słowa 32-bitowego. Zapis i przeniesienie ceny małej SRAM na całość to założenia. Cena jednego przesłania 5,2 pJ to przybliżenie z <a href="https://think.in2p3.fr/wp-content/uploads/2021/11/Intel-LOIHI.pdf#page=15">Davies i in., tabela 2, Loihi 1</a>, 1,7 pJ lokalnie i średnio 3,5 pJ na jeden skok. Nie jest to cena natywnej paczki FP32 w Loihi 2.</p>
+<p>Przyjęte jak w NC1 100 mW mocy bazowej, 64 MAC/ns, 128 B/ns do pamięci, 16 operacji pomocniczych/ns i 16 pakietów/ns. Czas zastępczy to maksimum czasu macierzy i ruchu słów, plus czas operacji dodatkowych i komunikacji. Energia bazowa w pJ to 100 razy ten czas w ns. Zakładam lokalną pamięć i jeden odczyt na wagę na pozycję, pozostawienie historii na układzie i jeden skok na przekazywaną aktywację. Stany TF i KV uzupełniam bez kopiowania całej tablicy. Koszt odczytu kluczy jest wliczony. Liczby operacji pomocniczych, sygnałów, mnożeń i słów to aproksymacje jawnie zdefiniowane w energy.py. Wariant treningu przyjmuje trzy przebiegi obliczeń i ruchu danych oraz dodatkowy odczyt czterech i zapis trzech słów i 10 prostych operacji na parametr przy aktualizacji AdamW. Współdzielenie wag, przeliczanie aktywacji i konieczność wyjścia poza SRAM mogą silnie zmienić wynik. Brak planu fizycznego rozmieszczenia buforów treningowych, obsługi hosta i kosztu zewnętrznej pamięci. To porównanie scenariuszy dla chipa hybrydowego, bez symulacji pojedynczych impulsów i bez kalibracji na krzemie.</p></article></html>

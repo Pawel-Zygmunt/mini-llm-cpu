@@ -1,0 +1,31 @@
+{
+ "nazwa": "hr_muon_m1_s1",
+ "siec": "hr",
+ "opt": "muon",
+ "mod": 1,
+ "seed": 1,
+ "szer": 192,
+ "parametry": 2125950,
+ "znaki": 200000000.0,
+ "kroki": 12434,
+ "czas": 343.9897744655609,
+ "bpc": 0.6115402161145259,
+ "aktywne_mlp": 134.3056252613969,
+ "impulsy_wej": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "energia_pJ": 2588296.02816,
+ "krzywa": [
+  {
+   "znaki": 20000000.0,
+   "bpc": 0.8533540368382261
+  },
+  {
+   "znaki": 50000000.0,
+   "bpc": 0.7346592554761748
+  }
+ ],
+ "probka": "\nOne day, a little girl named Mia went to the store with her mom. Mia saw a big, round ball and wanted to play with it. She asked her mom if they could have the ball. Her mom said, \"You can have the ball, but you must be careful.\"\nMia was very happy. She picked a big, round ball and started to slap it. The ball rolled down the road and hit a red ball. The ball went up, up, up, up into the air. Mia was sad and worried.\nThen, a friendly dog came running up to her. The dog picked up the ball in his mouth and threw it up in the air. The ball went up and up, and the shiny ball went into the air. Mia and her mom laughed and played with the ball all day. They were happy that they had the ball outside to play.\n\n\nOnce upon a time, there was a little girl called Amy. One day, Amy was walking in the park when she saw a big journey. She decided to go on a trip and she ran to the journey. She asked her mom if they could go.\nHer mom said, \"Yes, you can come, but"
+}

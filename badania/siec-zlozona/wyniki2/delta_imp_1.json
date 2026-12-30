@@ -1,0 +1,62 @@
+{
+ "war": "delta_imp",
+ "seed": 1,
+ "parametry": 1378763,
+ "krzywa": [
+  {
+   "znaki": 1000000.0,
+   "bpc": 2.762492170661696,
+   "aktywne_mlp": 27.81356470073709,
+   "frakcja_mlp": 0.03621557903741809,
+   "energia_pJ": 4592044.151940862
+  },
+  {
+   "znaki": 3000000.0,
+   "bpc": 2.0323973264720863,
+   "aktywne_mlp": 17.22014571132943,
+   "frakcja_mlp": 0.022422064728293528,
+   "energia_pJ": 4586552.523536753
+  },
+  {
+   "znaki": 10000000.0,
+   "bpc": 1.600313507376485,
+   "aktywne_mlp": 14.109664509264297,
+   "frakcja_mlp": 0.018371958996437888,
+   "energia_pJ": 4584940.050081602
+  },
+  {
+   "znaki": 30000000.0,
+   "bpc": 1.4210052153622672,
+   "aktywne_mlp": 13.11136723041804,
+   "frakcja_mlp": 0.017072092747940155,
+   "energia_pJ": 4584422.532772249
+  },
+  {
+   "znaki": 59998208,
+   "bpc": 1.4895469400445773,
+   "aktywne_mlp": 12.88576234439502,
+   "frakcja_mlp": 0.016778336385931018,
+   "energia_pJ": 4584305.579199334
+  }
+ ],
+ "imiona": {
+  "pierwsze": [
+   7.484615721724928,
+   2000
+  ],
+  "blisko": [
+   7.5710604775202714,
+   9280
+  ],
+  "daleko": [
+   7.606325224749568,
+   2790
+  ]
+ },
+ "probka": "\n<KONIEC BAJKI>\nOnce upon a time pin wow.\nOncheng, she ste le. Bounc st meg, hang, ering mex. He wanted ate gun ate. Hir fell wore comes, hell, come tip! Boby woled need, studde. Boby and saggod hn'spares, theyghedged.\nOncelve theerings sants att fuzz wit, lunch, and anjement stradged ont outims. \nBobo shines and sand, and mosel. They ate went togetwed at a kitc frog sel aby. Boby was vere once and oug, olit. They hadgu stelk wit there, an all gook atticin- hime frogs. Toget in helpon and sailed.\nAnim whey, hell came fit. Som ",
+ "czas": 66.20991277694702,
+ "energia_transformer": {
+  "ctx128": 6866879.999999999,
+  "ctx2048": 17041344.0
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "war": "lif",
+ "seed": 1,
+ "parametry": 1245279,
+ "krzywa": [
+  {
+   "znaki": 1000000.0,
+   "bpc": 2.991060972213745,
+   "impulsy_na_krok": 338.606328,
+   "energia_pJ": 345720.8329288001
+  },
+  {
+   "znaki": 3000000.0,
+   "bpc": 2.602344036102295,
+   "impulsy_na_krok": 249.623178,
+   "energia_pJ": 256105.9025638
+  },
+  {
+   "znaki": 10000000.0,
+   "bpc": 2.174111843109131,
+   "impulsy_na_krok": 166.866984,
+   "energia_pJ": 172762.1395864
+  },
+  {
+   "znaki": 30000000.0,
+   "bpc": 1.8615331649780273,
+   "impulsy_na_krok": 138.221285,
+   "energia_pJ": 143913.0561235
+  },
+  {
+   "znaki": 59998208,
+   "bpc": 1.7281454801559448,
+   "impulsy_na_krok": 144.355202,
+   "energia_pJ": 150090.5239342
+  }
+ ],
+ "imiona": {
+  "pierwsze": [
+   6.355880749672186,
+   2000
+  ],
+  "blisko": [
+   6.554547733279017,
+   9280
+  ],
+  "daleko": [
+   6.524524125133017,
+   2790
+  ]
+ },
+ "probka": "\n<KONIEC BAJKI>\nOnce upon a time there was a little girl name. They playing and they nice to her big herater.\n\n<KONIEC BAJKI>\n\nOne day, a big dog named Tim and one give gin, but the from to do alway and laughed and aroughter. They went outre and wanted to see the back, but they were dadme and put on the barree at they had a fun saw a truck. She shep and we can friends. They to made a small ball out of it ondito to the old shose. She had the way beat to be water. Then reached to stop. They said, \"I'm said. \"Go so sister. She wanted to play a ",
+ "czas": 454.4807240962982
+}
