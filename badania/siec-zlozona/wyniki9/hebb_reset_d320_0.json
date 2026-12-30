@@ -1,0 +1,226 @@
+{
+ "war": "hebb_reset",
+ "seed": 0,
+ "szerokosc": 320,
+ "M0": {
+  "koniec": {
+   "dosl_1": {
+    "trafnosc": 0.08333333333333333,
+    "skalibrowana": 0.25,
+    "n": 24
+   },
+   "dosl_10": {
+    "trafnosc": 0.041666666666666664,
+    "skalibrowana": 0.125,
+    "n": 24
+   },
+   "dosl_3": {
+    "trafnosc": 0.125,
+    "skalibrowana": 0.08333333333333333,
+    "n": 24
+   },
+   "inne_1": {
+    "trafnosc": 0.125,
+    "skalibrowana": 0.20833333333333334,
+    "n": 24
+   },
+   "inne_10": {
+    "trafnosc": 0.125,
+    "skalibrowana": 0.125,
+    "n": 24
+   },
+   "inne_3": {
+    "trafnosc": 0.125,
+    "skalibrowana": 0.041666666666666664,
+    "n": 24
+   }
+  },
+  "bpc_val": 0.6975258588790894
+ },
+ "w_kontekscie": {
+  "dosl_1": {
+   "trafnosc": 0.4583333333333333,
+   "skalibrowana": 0.4583333333333333,
+   "n": 24
+  },
+  "dosl_10": {
+   "trafnosc": 0.5416666666666666,
+   "skalibrowana": 0.5416666666666666,
+   "n": 24
+  },
+  "dosl_3": {
+   "trafnosc": 0.6666666666666666,
+   "skalibrowana": 0.6666666666666666,
+   "n": 24
+  },
+  "inne_1": {
+   "trafnosc": 0.6666666666666666,
+   "skalibrowana": 0.6666666666666666,
+   "n": 24
+  },
+  "inne_10": {
+   "trafnosc": 0.6666666666666666,
+   "skalibrowana": 0.6666666666666666,
+   "n": 24
+  },
+  "inne_3": {
+   "trafnosc": 0.6666666666666666,
+   "skalibrowana": 0.6666666666666666,
+   "n": 24
+  }
+ },
+ "bramka": [
+  -9.522879600524902,
+  1.1221895217895508,
+  0.1157667264342308,
+  7.0820817947387695
+ ],
+ "M1_naiwne": {
+  "po_nauce": {
+   "dosl_1": {
+    "trafnosc": 0.041666666666666664,
+    "skalibrowana": 0.25,
+    "n": 24
+   },
+   "dosl_10": {
+    "trafnosc": 0.375,
+    "skalibrowana": 0.20833333333333334,
+    "n": 24
+   },
+   "dosl_3": {
+    "trafnosc": 0.125,
+    "skalibrowana": 0.25,
+    "n": 24
+   },
+   "inne_1": {
+    "trafnosc": 0.125,
+    "skalibrowana": 0.20833333333333334,
+    "n": 24
+   },
+   "inne_10": {
+    "trafnosc": 0.16666666666666666,
+    "skalibrowana": 0.125,
+    "n": 24
+   },
+   "inne_3": {
+    "trafnosc": 0.125,
+    "skalibrowana": 0.125,
+    "n": 24
+   }
+  },
+  "koniec": {
+   "dosl_1": {
+    "trafnosc": 0.0,
+    "skalibrowana": 0.20833333333333334,
+    "n": 24
+   },
+   "dosl_10": {
+    "trafnosc": 0.25,
+    "skalibrowana": 0.16666666666666666,
+    "n": 24
+   },
+   "dosl_3": {
+    "trafnosc": 0.125,
+    "skalibrowana": 0.20833333333333334,
+    "n": 24
+   },
+   "inne_1": {
+    "trafnosc": 0.125,
+    "skalibrowana": 0.20833333333333334,
+    "n": 24
+   },
+   "inne_10": {
+    "trafnosc": 0.16666666666666666,
+    "skalibrowana": 0.16666666666666666,
+    "n": 24
+   },
+   "inne_3": {
+    "trafnosc": 0.16666666666666666,
+    "skalibrowana": 0.041666666666666664,
+    "n": 24
+   }
+  },
+  "bpc_val": 0.7008506655693054,
+  "koszt": {
+   "kroki_gradientu": 7634
+  },
+  "dBPC": 0.0033248066902160645
+ },
+ "M6_pamiec_oszczedna": {
+  "po_nauce": {
+   "dosl_1": {
+    "trafnosc": 0.041666666666666664,
+    "skalibrowana": 0.20833333333333334,
+    "n": 24
+   },
+   "dosl_10": {
+    "trafnosc": 0.08333333333333333,
+    "skalibrowana": 0.0,
+    "n": 24
+   },
+   "dosl_3": {
+    "trafnosc": 0.08333333333333333,
+    "skalibrowana": 0.16666666666666666,
+    "n": 24
+   },
+   "inne_1": {
+    "trafnosc": 0.125,
+    "skalibrowana": 0.125,
+    "n": 24
+   },
+   "inne_10": {
+    "trafnosc": 0.16666666666666666,
+    "skalibrowana": 0.125,
+    "n": 24
+   },
+   "inne_3": {
+    "trafnosc": 0.16666666666666666,
+    "skalibrowana": 0.041666666666666664,
+    "n": 24
+   }
+  },
+  "koniec": {
+   "dosl_1": {
+    "trafnosc": 0.0,
+    "skalibrowana": 0.20833333333333334,
+    "n": 24
+   },
+   "dosl_10": {
+    "trafnosc": 0.041666666666666664,
+    "skalibrowana": 0.041666666666666664,
+    "n": 24
+   },
+   "dosl_3": {
+    "trafnosc": 0.20833333333333334,
+    "skalibrowana": 0.16666666666666666,
+    "n": 24
+   },
+   "inne_1": {
+    "trafnosc": 0.125,
+    "skalibrowana": 0.08333333333333333,
+    "n": 24
+   },
+   "inne_10": {
+    "trafnosc": 0.16666666666666666,
+    "skalibrowana": 0.125,
+    "n": 24
+   },
+   "inne_3": {
+    "trafnosc": 0.16666666666666666,
+    "skalibrowana": 0.08333333333333333,
+    "n": 24
+   }
+  },
+  "bpc_val": 0.7023647427558899,
+  "koszt": {
+   "wpisy": 50293,
+   "bajty": 32237813,
+   "mac_na_znak": 768595.2059094515,
+   "energia_uJ": 3.5355379471834762,
+   "usuniete": 0,
+   "kroki_gradientu": 0
+  },
+  "dBPC": 0.004838883876800537
+ },
+ "czas": 352.42038917541504
+}

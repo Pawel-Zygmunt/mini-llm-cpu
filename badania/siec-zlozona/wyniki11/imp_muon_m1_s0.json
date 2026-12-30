@@ -1,0 +1,31 @@
+{
+ "nazwa": "imp_muon_m1_s0",
+ "siec": "imp",
+ "opt": "muon",
+ "mod": 1,
+ "seed": 0,
+ "szer": 192,
+ "parametry": 2127678,
+ "znaki": 200000000.0,
+ "kroki": 12434,
+ "czas": 479.60347723960876,
+ "bpc": 0.6992200194985467,
+ "aktywne_mlp": 94.07645990171477,
+ "impulsy_wej": [
+  145.6808357844277,
+  268.38587087802796,
+  142.70431066442424
+ ],
+ "energia_pJ": 1214236.9612005556,
+ "krzywa": [
+  {
+   "znaki": 20000000.0,
+   "bpc": 0.9006480347134526
+  },
+  {
+   "znaki": 50000000.0,
+   "bpc": 0.8064241176809207
+  }
+ ],
+ "probka": "\nOne day, a little girl named Mia went to the store with her mom. Mia saw a big bricks in her room. Inside was a big room with something shiny inside. Mia thought, \"This is a slept, this can glow. It is a perfect place!\"\nMia thought this is a toy thatinkled in a room. She wanted to use it to see how it could be. So, she asked her mom, \"Can I have a my toy, please?\"\nHer mom said, \"Yes, Mia. Let's be careful when it is not dangerous.\" They both started to move it near a big house. Mia was happy to find a safe toy that was hiding behind the couch.\nWhen they came through the room, Mia and her mom saw that they had a surprise for Mia. Mia and her mom were happy. They learned that being useful can bring fun things can be together for the bricks.\n\nOne day, a little boy named Tim went to the park. He had many friends. Tim liked to play with the big, red ball. He ran and played with his friends. But he also wanted to do.\nAt home, Tim's friend, Sue, saw Tim's"
+}

@@ -1,0 +1,62 @@
+{
+ "war": "delta",
+ "seed": 0,
+ "parametry": 1378763,
+ "krzywa": [
+  {
+   "znaki": 1000000.0,
+   "bpc": 2.572321949524724,
+   "aktywne_mlp": 767.999997999936,
+   "frakcja_mlp": 0.99999999739575,
+   "energia_pJ": 6612518.399999999
+  },
+  {
+   "znaki": 3000000.0,
+   "bpc": 1.8037678500855916,
+   "aktywne_mlp": 767.9376230039361,
+   "frakcja_mlp": 0.9999187799530418,
+   "energia_pJ": 6612518.399999999
+  },
+  {
+   "znaki": 10000000.0,
+   "bpc": 1.36372899596763,
+   "aktywne_mlp": 762.9829751218705,
+   "frakcja_mlp": 0.9934674155232689,
+   "energia_pJ": 6612518.399999999
+  },
+  {
+   "znaki": 30000000.0,
+   "bpc": 1.1571274442540949,
+   "aktywne_mlp": 743.6409841781605,
+   "frakcja_mlp": 0.9682825314819797,
+   "energia_pJ": 6612518.399999999
+  },
+  {
+   "znaki": 59998208,
+   "bpc": 1.1384746023122951,
+   "aktywne_mlp": 740.3258097592457,
+   "frakcja_mlp": 0.9639658981240178,
+   "energia_pJ": 6612518.399999999
+  }
+ ],
+ "imiona": {
+  "pierwsze": [
+   6.929176145577803,
+   2000
+  ],
+  "blisko": [
+   7.617105835792558,
+   9280
+  ],
+  "daleko": [
+   7.76296362068177,
+   2790
+  ]
+ },
+ "probka": "\n<KONIEC BAJKI>\nOnce upon a timelese wheleley boothery bunaliamaliotheryir.\nOntt too twar, thene tround andron wastinsted intiloring witbandons countily toins. Toliro orange andises lows andise bondges seganing andis. He thought andidden ands wera veaves and and ther he coulared. Tommy, troumldy priintes intup.\nOn the ottery dan andadong, they had an idot andid did. They asked the ballow squirres to the other as he all thered he was a jumble. He thought his hat, he saw how happen itseepon. Tommy washed the greence at the bigge",
+ "czas": 64.9190845489502,
+ "energia_transformer": {
+  "ctx128": 6866879.999999999,
+  "ctx2048": 17041344.0
+ }
+}

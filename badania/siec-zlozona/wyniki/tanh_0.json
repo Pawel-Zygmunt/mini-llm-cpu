@@ -1,0 +1,53 @@
+{
+ "war": "tanh",
+ "seed": 0,
+ "parametry": 1244255,
+ "krzywa": [
+  {
+   "znaki": 1000000.0,
+   "bpc": 2.641747236251831,
+   "impulsy_na_krok": 0.0,
+   "energia_pJ": 5270937.6
+  },
+  {
+   "znaki": 3000000.0,
+   "bpc": 1.9440375566482544,
+   "impulsy_na_krok": 0.0,
+   "energia_pJ": 5270937.6
+  },
+  {
+   "znaki": 10000000.0,
+   "bpc": 1.6396851539611816,
+   "impulsy_na_krok": 0.0,
+   "energia_pJ": 5270937.6
+  },
+  {
+   "znaki": 30000000.0,
+   "bpc": 1.6486612558364868,
+   "impulsy_na_krok": 0.0,
+   "energia_pJ": 5270937.6
+  },
+  {
+   "znaki": 59998208,
+   "bpc": 1.272359013557434,
+   "impulsy_na_krok": 0.0,
+   "energia_pJ": 5270937.6
+  }
+ ],
+ "imiona": {
+  "pierwsze": [
+   7.0287035841424945,
+   2000
+  ],
+  "blisko": [
+   7.178673880481651,
+   9280
+  ],
+  "daleko": [
+   7.125424222575708,
+   2790
+  ]
+ },
+ "probka": "\n<KONIEC BAJKI>\nOnce upon a time there was a little girl named Lily. She had a big red ball in the sky. Mark was sad. She sat down and saw a big ourst plaging with all the tube. He was so happy to have sugeen and agreed to run and make a magic truck. They saw a big stade.\n\n<KONIEC BAJKI>\n\nOne day, a girl named Lily, Spot always saw a pretty stamp. The dog was proud.\n\n<KONIEC BAJKI>\n\nOnce upon a time, in a small town, there was a little girl named Sue. They finished, even when she noticed the sunset from singing around. The people went to the party. She saw",
+ "czas": 366.74571442604065
+}

@@ -1,0 +1,31 @@
+{
+ "nazwa": "imp_muon_m0_s1",
+ "siec": "imp",
+ "opt": "muon",
+ "mod": 0,
+ "seed": 1,
+ "szer": 192,
+ "parametry": 2918572,
+ "znaki": 200000000.0,
+ "kroki": 12434,
+ "czas": 346.38372921943665,
+ "bpc": 0.677691669747089,
+ "aktywne_mlp": 28.14570002091175,
+ "impulsy_wej": [
+  264.7433881810103,
+  282.8103671603731,
+  245.20326765756766
+ ],
+ "energia_pJ": 1306177.2133406915,
+ "krzywa": [
+  {
+   "znaki": 20000000.0,
+   "bpc": 0.9038385856335406
+  },
+  {
+   "znaki": 50000000.0,
+   "bpc": 0.8007040950745977
+  }
+ ],
+ "probka": "\nOne day, a little girl named Lucy went to the store with her mom. They saw a big, expensive toy car. Lucy was very happy to see the car. She wanted to touch it, so she took it and walked close to it.\nAt the store, Lucy saw a small toy car. She felt very lucky and wanted to play with it. Lucy tried to push it, but it didn't listen. She started to cry. The toy car went away, and Lucy's mom had to go home. Lucy knew she loved to listen to her mom and dad.\n\nOne day, a little girl named Amy was playing hide in her room. She had a toy she found. Her toy was not her, but she wanted to play with it. So, she asked her mom, \"Can I play with the toy, please?\"\nHer mom said, \"Yes, but be careful with your toy.\" Amy took the toy with her and took a bite of it. She was very happy to say, \"Yuck! I want to play with it!\"\nAmy's mom came into the room and saw Amy playing with her toy. \"Can we play with it?\" she asked. Amy said, \""
+}

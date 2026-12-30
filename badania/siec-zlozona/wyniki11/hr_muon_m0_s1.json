@@ -1,0 +1,31 @@
+{
+ "nazwa": "hr_muon_m0_s1",
+ "siec": "hr",
+ "opt": "muon",
+ "mod": 0,
+ "seed": 1,
+ "szer": 192,
+ "parametry": 2916844,
+ "znaki": 200000000.0,
+ "kroki": 12434,
+ "czas": 343.33368015289307,
+ "bpc": 0.6020460736101987,
+ "aktywne_mlp": 399.01167398577996,
+ "impulsy_wej": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "energia_pJ": 2585592.37632,
+ "krzywa": [
+  {
+   "znaki": 20000000.0,
+   "bpc": 0.8544562287318309
+  },
+  {
+   "znaki": 50000000.0,
+   "bpc": 0.7383470670471496
+  }
+ ],
+ "probka": "\nOne day, a little girl named Mia went to the store with her mom. Mia saw a big, friendly bear. The bear was sad. Mia asked, \"Why are you sad, bear?\"\nThe bear said, \"I lost my toy. I can't find it.\" Mia wanted to help the bear. The bear said, \"I will lead you to find your toy!\"\nMia and the bear walked and looked for the toy. They found the toy under a big tree. Mia was very happy. She said, \"Thank you, animals!\" She gave the bear a big hug.\nAfter that day, Mia and the bear went back to the park. Mia learned that helping others makes them happy. The bear was a happy place.\n\n\nThere was a bird that was very frustrated. It flew away from home and landed in a tree. It watched the birds fly around and enjoying the sun. It seemed to feel happy with its wings.\nThe bird thought this was a great idea to explore the world. So journeyed the mountain and saw how much fun it was to go and play.\nThe bird was also excited about the playground and wished for something to do. Just as it was, a"
+}

@@ -1,0 +1,62 @@
+{
+ "war": "delta_reset",
+ "seed": 0,
+ "parametry": 1378763,
+ "krzywa": [
+  {
+   "znaki": 1000000.0,
+   "bpc": 2.201719914866021,
+   "aktywne_mlp": 767.999997999936,
+   "frakcja_mlp": 0.99999999739575,
+   "energia_pJ": 6612518.399999999
+  },
+  {
+   "znaki": 3000000.0,
+   "bpc": 1.664060683284229,
+   "aktywne_mlp": 767.9261909714445,
+   "frakcja_mlp": 0.9999038944940684,
+   "energia_pJ": 6612518.399999999
+  },
+  {
+   "znaki": 10000000.0,
+   "bpc": 1.2776315917648575,
+   "aktywne_mlp": 763.7723107139428,
+   "frakcja_mlp": 0.994495196242113,
+   "energia_pJ": 6612518.399999999
+  },
+  {
+   "znaki": 30000000.0,
+   "bpc": 1.0478529457644423,
+   "aktywne_mlp": 749.4842918306719,
+   "frakcja_mlp": 0.975891004987854,
+   "energia_pJ": 6612518.399999999
+  },
+  {
+   "znaki": 59998208,
+   "bpc": 0.9340399583831978,
+   "aktywne_mlp": 747.3405262301727,
+   "frakcja_mlp": 0.9730996435288707,
+   "energia_pJ": 6612518.399999999
+  }
+ ],
+ "imiona": {
+  "pierwsze": [
+   8.423113592778682,
+   2000
+  ],
+  "blisko": [
+   7.886776453788486,
+   9280
+  ],
+  "daleko": [
+   7.827858540278757,
+   2790
+  ]
+ },
+ "probka": "\n<KONIEC BAJKI>\nOnce upon a time, in a little town, there lived a little girl named Mia.\nOne day, Mia was playing outside in the park. She saw a big tree grass with lots of fair. She wanted to see who was delicious.\nMia went to the path and said, \"Hi Tom! We can be friends and play with the others.\" They looked everywhere for them.\nOountain was pretty, but they did not know that to do with the other kids, but they had lost it. Mia said, \"Mom, I know what is it!\" It said to the toy. Days went to sleep with the big bottle and pl",
+ "czas": 139.13565874099731,
+ "energia_transformer": {
+  "ctx128": 6866879.999999999,
+  "ctx2048": 17041344.0
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "war": "lif_hebb",
+ "seed": 0,
+ "parametry": 1246304,
+ "krzywa": [
+  {
+   "znaki": 1000000.0,
+   "bpc": 3.098236083984375,
+   "impulsy_na_krok": 325.430388,
+   "energia_pJ": 732392.8330260476,
+   "eta": 0.028780974447727203,
+   "alpha": -0.00502418028190732
+  },
+  {
+   "znaki": 3000000.0,
+   "bpc": 2.616619110107422,
+   "impulsy_na_krok": 265.405439,
+   "energia_pJ": 584704.3125450045,
+   "eta": 0.02959161438047886,
+   "alpha": -0.027096960693597794
+  },
+  {
+   "znaki": 10000000.0,
+   "bpc": 2.1603710651397705,
+   "impulsy_na_krok": 180.008431,
+   "energia_pJ": 385765.79257767356,
+   "eta": 0.017418818548321724,
+   "alpha": -0.06884942948818207
+  },
+  {
+   "znaki": 30000000.0,
+   "bpc": 1.8899019956588745,
+   "impulsy_na_krok": 142.76765,
+   "energia_pJ": 303121.1082528702,
+   "eta": 0.0102310786023736,
+   "alpha": -0.1293480098247528
+  },
+  {
+   "znaki": 59998208,
+   "bpc": 1.7461422681808472,
+   "impulsy_na_krok": 144.42802,
+   "energia_pJ": 306752.6298390084,
+   "eta": 0.0059508066624403,
+   "alpha": -0.16044016182422638
+  }
+ ],
+ "imiona": {
+  "pierwsze": [
+   6.382460838421248,
+   2000
+  ],
+  "blisko": [
+   6.541760182800575,
+   9280
+  ],
+  "daleko": [
+   6.466378891440342,
+   2790
+  ]
+ },
+ "probka": "\n<KONIEC BAJKI>\nOnce upon a time, in a little boy named Tim. Tom always happy and went to play with. She was very happy. Tim smiles, she sad an idens in the bird ling from their and looked. Lily had longerd and that better to started to share the flew that it was not. \"We shat Mia know, they were they are splaste sand to learned as away from his friends. One day whom saw a resck in and felt to big look ool and saw happy she could be arrue stick. The bird was very sad to play in the park. Everyw a small bext was thatter and a l",
+ "czas": 3820.7343895435333
+}

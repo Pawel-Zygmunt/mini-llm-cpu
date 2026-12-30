@@ -1,0 +1,53 @@
+{
+ "war": "transformer",
+ "seed": 1,
+ "parametry": 1396127,
+ "krzywa": [
+  {
+   "znaki": 1000000.0,
+   "bpc": 2.80440354347229,
+   "impulsy_na_krok": null,
+   "energia_pJ": 6866879.999999999
+  },
+  {
+   "znaki": 3000000.0,
+   "bpc": 1.864161729812622,
+   "impulsy_na_krok": null,
+   "energia_pJ": 6866879.999999999
+  },
+  {
+   "znaki": 10000000.0,
+   "bpc": 1.4017564058303833,
+   "impulsy_na_krok": null,
+   "energia_pJ": 6866879.999999999
+  },
+  {
+   "znaki": 30000000.0,
+   "bpc": 1.165355920791626,
+   "impulsy_na_krok": null,
+   "energia_pJ": 6866879.999999999
+  },
+  {
+   "znaki": 59998208,
+   "bpc": 1.0512261390686035,
+   "impulsy_na_krok": null,
+   "energia_pJ": 6866879.999999999
+  }
+ ],
+ "imiona": {
+  "pierwsze": [
+   8.458962033333723,
+   2000
+  ],
+  "blisko": [
+   8.31089724419088,
+   9280
+  ],
+  "daleko": [
+   8.267250788591195,
+   2790
+  ]
+ },
+ "probka": "\n<KONIEC BAJKI>\nOnce upon a time, in a big forest, there was a big tree in the park. The moral of the story is to always listen to everyone later. She picked it up and down and came back.\n\n<KONIEC BAJKI>\n\nOnce upon a time, there was a little boy named Tim. He loved to play with his friends. One day, Tim was dead because he could not find more vase.\nTim saw a big tree and felt sad and wanted to soar the squirrel. The teacher started to shake! It became even more cocoa time, the frog went back to playing in the snow. All the kitten to be succe",
+ "czas": 153.53597807884216
+}

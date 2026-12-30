@@ -1,0 +1,15 @@
+{
+ "nazwa": "repo_5min",
+ "parametry": 5773361,
+ "wynik_repo": {
+  "params": 5773361,
+  "steps": 555,
+  "tokens": 4546560,
+  "val_loss": 2.0785,
+  "val_bpb": 0.7441
+ },
+ "bpc": 0.7880756963913564,
+ "znaki_na_token_val": 3.917789113247612,
+ "energia_pJ_ctx128": 7240315.387084799,
+ "energia_pJ_ctx256": 7702002.7183104
+}

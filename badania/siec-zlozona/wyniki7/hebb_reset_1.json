@@ -1,0 +1,171 @@
+{
+ "war": "hebb_reset",
+ "seed": 1,
+ "ref": {
+  "pierwsze": 33.68119071446732,
+  "dalsze": 15.674124043789934,
+  "n_pierw": 250,
+  "n_dalsze": 579
+ },
+ "znane": {
+  "pierwsze": 4.306193838970764,
+  "dalsze": 1.9729524109852372,
+  "n_pierw": 250,
+  "n_dalsze": 579
+ },
+ "metody": {
+  "M0_brak": {
+   "po_nauce": {
+    "pierwsze": 33.68119071446732,
+    "dalsze": 15.674124043789934,
+    "n_pierw": 250,
+    "n_dalsze": 579
+   },
+   "koniec": {
+    "pierwsze": 33.68119071446732,
+    "dalsze": 15.674124043789934,
+    "n_pierw": 250,
+    "n_dalsze": 579
+   },
+   "bpc_tekst": 0.7825725674629211,
+   "koszt": {},
+   "zysk_po_nauce": 0.0,
+   "zysk_koniec": 0.0,
+   "metoda": "M0_brak",
+   "cfg": {},
+   "czas": 48.48075008392334
+  },
+  "M1_naiwne": {
+   "po_nauce": {
+    "pierwsze": 18.902628510393086,
+    "dalsze": 5.351269672034126,
+    "n_pierw": 250,
+    "n_dalsze": 579
+   },
+   "koniec": {
+    "pierwsze": 23.272536840079585,
+    "dalsze": 7.824856337327358,
+    "n_pierw": 250,
+    "n_dalsze": 579
+   },
+   "bpc_tekst": 0.7866753935813904,
+   "koszt": {
+    "kroki_gradientu": 6931
+   },
+   "zysk_po_nauce": 14.778562204074234,
+   "zysk_koniec": 10.408653874387735,
+   "metoda": "M1_naiwne",
+   "cfg": {
+    "lr": 3e-05
+   },
+   "czas": 164.93727946281433
+  },
+  "M2_sen": {
+   "po_nauce": {
+    "pierwsze": 23.042436439191633,
+    "dalsze": 6.754821225075577,
+    "n_pierw": 250,
+    "n_dalsze": 579
+   },
+   "koniec": {
+    "pierwsze": 26.27451356915955,
+    "dalsze": 9.130830617985515,
+    "n_pierw": 250,
+    "n_dalsze": 579
+   },
+   "bpc_tekst": 0.7893118262290955,
+   "koszt": {
+    "kroki_gradientu": 3460
+   },
+   "zysk_po_nauce": 10.638754275275687,
+   "zysk_koniec": 7.406677145307771,
+   "metoda": "M2_sen",
+   "cfg": {
+    "lr": 3e-05,
+    "stare": true
+   },
+   "czas": 187.31920337677002
+  },
+  "M2_sen_bez_starych": {
+   "po_nauce": {
+    "pierwsze": 21.322077136737178,
+    "dalsze": 5.916268503333002,
+    "n_pierw": 250,
+    "n_dalsze": 579
+   },
+   "koniec": {
+    "pierwsze": 24.263945527865843,
+    "dalsze": 8.19454869431787,
+    "n_pierw": 250,
+    "n_dalsze": 579
+   },
+   "bpc_tekst": 0.7965298891067505,
+   "koszt": {
+    "kroki_gradientu": 3460
+   },
+   "zysk_po_nauce": 12.359113577730142,
+   "zysk_koniec": 9.417245186601477,
+   "metoda": "M2_sen_bez_starych",
+   "cfg": {
+    "lr": 3e-05,
+    "stare": false
+   },
+   "czas": 133.38366746902466
+  },
+  "M3_pamiec_dluga": {
+   "po_nauce": {
+    "pierwsze": 14.255780281261774,
+    "dalsze": 7.7981074135012385,
+    "n_pierw": 250,
+    "n_dalsze": 579
+   },
+   "koniec": {
+    "pierwsze": 16.949875388735208,
+    "dalsze": 8.779886298864977,
+    "n_pierw": 250,
+    "n_dalsze": 579
+   },
+   "bpc_tekst": 0.782433807849884,
+   "koszt": {
+    "wpisy": 886386,
+    "bajty": 341258610,
+    "mac_na_znak": 170186112
+   },
+   "zysk_po_nauce": 19.425410433205546,
+   "zysk_koniec": 16.731315325732112,
+   "metoda": "M3_pamiec_dluga",
+   "cfg": {
+    "theta": 0.0,
+    "lam": 0.15,
+    "T": 16.0
+   },
+   "czas": 97.36052560806274
+  },
+  "M4_statystyki": {
+   "po_nauce": {
+    "pierwsze": 33.405887996357166,
+    "dalsze": 15.373416217895345,
+    "n_pierw": 250,
+    "n_dalsze": 579
+   },
+   "koniec": {
+    "pierwsze": 43.55799092213064,
+    "dalsze": 26.405429272092107,
+    "n_pierw": 250,
+    "n_dalsze": 579
+   },
+   "bpc_tekst": 1.6433590650558472,
+   "koszt": {
+    "bajty": 220796,
+    "mac_na_znak": 18240
+   },
+   "zysk_po_nauce": 0.2753027181101544,
+   "zysk_koniec": -9.876800207663322,
+   "metoda": "M4_statystyki",
+   "cfg": {
+    "omega": 1.0
+   },
+   "czas": 50.88180470466614
+  }
+ }
+}

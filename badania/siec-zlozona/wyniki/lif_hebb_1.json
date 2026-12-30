@@ -1,0 +1,63 @@
+{
+ "war": "lif_hebb",
+ "seed": 1,
+ "parametry": 1246304,
+ "krzywa": [
+  {
+   "znaki": 1000000.0,
+   "bpc": 2.9291114807128906,
+   "impulsy_na_krok": 322.279414,
+   "energia_pJ": 724478.724401165,
+   "eta": 0.027956608682870865,
+   "alpha": -0.006079473532736301
+  },
+  {
+   "znaki": 3000000.0,
+   "bpc": 2.5556962490081787,
+   "impulsy_na_krok": 238.258997,
+   "energia_pJ": 520041.5422002014,
+   "eta": 0.028572600334882736,
+   "alpha": -0.028604133054614067
+  },
+  {
+   "znaki": 10000000.0,
+   "bpc": 2.1533544063568115,
+   "impulsy_na_krok": 160.084578,
+   "energia_pJ": 341240.2904906942,
+   "eta": 0.016224343329668045,
+   "alpha": -0.07154608517885208
+  },
+  {
+   "znaki": 30000000.0,
+   "bpc": 1.8799535036087036,
+   "impulsy_na_krok": 150.948096,
+   "energia_pJ": 321061.1876726227,
+   "eta": 0.01018545776605606,
+   "alpha": -0.14033973217010498
+  },
+  {
+   "znaki": 59998208,
+   "bpc": 1.743204116821289,
+   "impulsy_na_krok": 161.642721,
+   "energia_pJ": 344696.64831975545,
+   "eta": 0.006244235672056675,
+   "alpha": -0.17309659719467163
+  }
+ ],
+ "imiona": {
+  "pierwsze": [
+   6.320776674443856,
+   2000
+  ],
+  "blisko": [
+   6.508380205120795,
+   9280
+  ],
+  "daleko": [
+   6.496917806891558,
+   2790
+  ]
+ },
+ "probka": "\n<KONIEC BAJKI>\nOnce upon a time, there was a big, scally came was was his day. Bob would played with her best gade. They with her friends wincedo their fgired. They looked up, Tim felt happy to have a swade and careful of the big, sour sun to the very sad.\n\"Mom, my sad. They star ever, they were played his leared and played her a big and weth to dof. The sometcame to see branch sow help. Somes, let's too see the ball and her picture on. The bug tre loved in the frost. They saw a big to moon at so pictures, and they wented in ",
+ "czas": 3881.4827218055725
+}

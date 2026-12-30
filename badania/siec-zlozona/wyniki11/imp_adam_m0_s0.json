@@ -1,0 +1,31 @@
+{
+ "nazwa": "imp_adam_m0_s0",
+ "siec": "imp",
+ "opt": "adam",
+ "mod": 0,
+ "seed": 0,
+ "szer": 192,
+ "parametry": 2918572,
+ "znaki": 200000000.0,
+ "kroki": 12434,
+ "czas": 335.7859516143799,
+ "bpc": 0.7264630012630542,
+ "aktywne_mlp": 52.74983662693433,
+ "impulsy_wej": [
+  205.78271460154693,
+  204.16687383096678,
+  223.76030371933376
+ ],
+ "energia_pJ": 1264296.4840783628,
+ "krzywa": [
+  {
+   "znaki": 20000000.0,
+   "bpc": 0.9857283637392944
+  },
+  {
+   "znaki": 50000000.0,
+   "bpc": 0.8522000038617127
+  }
+ ],
+ "probka": "\nOne day, a little girl named Mia went to the store with her mom. Mia was excited to see what was going on the shelf. She saw a big, bright door. It was not a normal day with many rooms.\nAs Mia walked, she saw a small bird. The bird had something under the door. Mia was very excited to see what was inside. She opened the door and saw a big, pretty bird. The bird was scared and started to cry.\nMom said, \"Why are you sad, little girl? Why are you crying?\" The bird replied, \"I hurt you, Mia. I will help you get better.\" Mia felt bad for the bird.\nMia wanted to help the bird, so she went to the bird. When she got to the door, she saw the bird again. The bird was surprised.\nMia said, \"Thank you, bird.\" Mia was happy, and they became good friends. The bird always played with Mia and all their friends. The bird had many friends. From that day on, Mia and the bird always used to help others and create something special.\n\nOnce upon a time, there was a little dog named Bobo. Bobo was a very"
+}

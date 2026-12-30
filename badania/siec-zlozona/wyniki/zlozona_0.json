@@ -1,0 +1,63 @@
+{
+ "war": "zlozona",
+ "seed": 0,
+ "parametry": 4589664,
+ "krzywa": [
+  {
+   "znaki": 1000000.0,
+   "bpc": 2.6011009216308594,
+   "impulsy_na_krok": 179.269435,
+   "energia_pJ": 723951.7591691972,
+   "eta": 0.02319890260696411,
+   "alpha": -0.0026284782215952873
+  },
+  {
+   "znaki": 3000000.0,
+   "bpc": 2.2131361961364746,
+   "impulsy_na_krok": 129.751724,
+   "energia_pJ": 523404.0866484749,
+   "eta": 0.020399508997797966,
+   "alpha": -0.012632207944989204
+  },
+  {
+   "znaki": 10000000.0,
+   "bpc": 1.8383198976516724,
+   "impulsy_na_krok": 112.620264,
+   "energia_pJ": 372613.45640588674,
+   "eta": 0.01023001130670309,
+   "alpha": -0.03772354498505592
+  },
+  {
+   "znaki": 30000000.0,
+   "bpc": 1.5797353982925415,
+   "impulsy_na_krok": 103.426482,
+   "energia_pJ": 219698.9953000067,
+   "eta": 0.00707089900970459,
+   "alpha": -0.09489203989505768
+  },
+  {
+   "znaki": 59998208,
+   "bpc": 1.4550105333328247,
+   "impulsy_na_krok": 101.360379,
+   "energia_pJ": 215310.98885842127,
+   "eta": 0.004908374510705471,
+   "alpha": -0.11935742199420929
+  }
+ ],
+ "imiona": {
+  "pierwsze": [
+   6.914527502941433,
+   2000
+  ],
+  "blisko": [
+   6.901470709171002,
+   9280
+  ],
+  "daleko": [
+   6.886017768217858,
+   2790
+  ]
+ },
+ "probka": "\n<KONIEC BAJKI>\nOnce upon a time, in a little town, there lived a little girl named Lily. She loved to play with her swimming three. One day, he wanted to play with his toys and shiny a party tree. The sughed to careful with her gear. He did not know how to do. She said, \"Don't wo know, they were playing in the floor!\"\nTim looked at the storm and didn't want to dis mom. Tim gamed out the sea. It was the oldy showed the kites with the rive.\n\n<KONIEC BAJKI>\n\n\nOnce upon a time, there was a graine thire park. In he spist there was a big bird. Th",
+ "czas": 8996.5494992733
+}

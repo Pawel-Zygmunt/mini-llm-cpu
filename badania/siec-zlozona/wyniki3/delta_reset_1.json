@@ -1,0 +1,62 @@
+{
+ "war": "delta_reset",
+ "seed": 1,
+ "parametry": 1378763,
+ "krzywa": [
+  {
+   "znaki": 1000000.0,
+   "bpc": 2.2093633332414893,
+   "aktywne_mlp": 767.9999989999679,
+   "frakcja_mlp": 0.9999999986978749,
+   "energia_pJ": 6612518.399999999
+  },
+  {
+   "znaki": 3000000.0,
+   "bpc": 1.6648056996455547,
+   "aktywne_mlp": 767.9297737527601,
+   "frakcja_mlp": 0.9999085595739063,
+   "energia_pJ": 6612518.399999999
+  },
+  {
+   "znaki": 10000000.0,
+   "bpc": 1.2775077948123397,
+   "aktywne_mlp": 764.3169758098926,
+   "frakcja_mlp": 0.9952043955857977,
+   "energia_pJ": 6612518.399999999
+  },
+  {
+   "znaki": 30000000.0,
+   "bpc": 1.051671535455797,
+   "aktywne_mlp": 749.7748861296895,
+   "frakcja_mlp": 0.9762693829813666,
+   "energia_pJ": 6612518.399999999
+  },
+  {
+   "znaki": 59998208,
+   "bpc": 0.938278384621504,
+   "aktywne_mlp": 747.5453147834064,
+   "frakcja_mlp": 0.9733662952908938,
+   "energia_pJ": 6612518.399999999
+  }
+ ],
+ "imiona": {
+  "pierwsze": [
+   8.163163462304889,
+   2000
+  ],
+  "blisko": [
+   7.883760573244267,
+   9280
+  ],
+  "daleko": [
+   7.859389900543846,
+   2790
+  ]
+ },
+ "probka": "\n<KONIEC BAJKI>\nOnce upon a time there was a loyal. The wind was very thirsty.\nOne day, a little bird came to the little bird. The bird was sad because it wanted to play with, so he wanted to try not to wait for him.\nThe bird said, \"No, I need to fly inside the bird.\" The bird started to run and play, but something unexpected happened. The bird went into the rock and saw a little girl named Lucy. The bird said, \"Look at my bird! You are very nice. I love my bird I can get you, bird.\"\nThe bird was scared. He went back to the li",
+ "czas": 139.13244652748108,
+ "energia_transformer": {
+  "ctx128": 6866879.999999999,
+  "ctx2048": 17041344.0
+ }
+}

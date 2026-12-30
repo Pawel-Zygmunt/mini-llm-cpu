@@ -1,0 +1,62 @@
+{
+ "war": "zlozona2",
+ "seed": 1,
+ "parametry": 2265803,
+ "krzywa": [
+  {
+   "znaki": 1000000.0,
+   "bpc": 2.502439245673109,
+   "aktywne_mlp": 53.92358388801775,
+   "frakcja_mlp": 0.07021299985418979,
+   "energia_pJ": 6640472.385887547
+  },
+  {
+   "znaki": 3000000.0,
+   "bpc": 1.9666660735519652,
+   "aktywne_mlp": 35.09309864582333,
+   "frakcja_mlp": 0.04569413886174913,
+   "energia_pJ": 6630710.662337994
+  },
+  {
+   "znaki": 10000000.0,
+   "bpc": 1.5080461844234352,
+   "aktywne_mlp": 27.78934792580029,
+   "frakcja_mlp": 0.03618404677838579,
+   "energia_pJ": 5853241.197964734
+  },
+  {
+   "znaki": 30000000.0,
+   "bpc": 1.341091567157577,
+   "aktywne_mlp": 20.231801750989366,
+   "frakcja_mlp": 0.026343491863267402,
+   "energia_pJ": 4601361.766027712
+  },
+  {
+   "znaki": 59998208,
+   "bpc": 1.3375799637627128,
+   "aktywne_mlp": 18.796840498895964,
+   "frakcja_mlp": 0.024475052732937454,
+   "energia_pJ": 4600617.882114627
+  }
+ ],
+ "imiona": {
+  "pierwsze": [
+   7.07959988896735,
+   2000
+  ],
+  "blisko": [
+   7.4385077836808895,
+   9280
+  ],
+  "daleko": [
+   7.43461722578865,
+   2790
+  ]
+ },
+ "probka": "\n<KONIEC BAJKI>\nOnce upon a timedy otheresteredatemorederineraderpered.\nThesphar abettile thense ica de a bigghter about fills, whicker is don a big as ifily. They want to tour cake bracert itting, gorns all alorings. His frun a gemmet, a nighter and cat a lutty, strp danger. The dungngorround boking herses a whee and picked it the corfach. He said, \"Histant ric my mat mean to preses this a maskine.\" His mommy sain and knot his hat washing this.\nThe litter shotters schoos and fall. The water away spill thither to a tring suid ",
+ "czas": 74.63596677780151,
+ "energia_transformer": {
+  "ctx128": 6866879.999999999,
+  "ctx2048": 17041344.0
+ }
+}

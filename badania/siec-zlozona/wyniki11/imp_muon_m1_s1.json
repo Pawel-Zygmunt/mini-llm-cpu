@@ -1,0 +1,31 @@
+{
+ "nazwa": "imp_muon_m1_s1",
+ "siec": "imp",
+ "opt": "muon",
+ "mod": 1,
+ "seed": 1,
+ "szer": 192,
+ "parametry": 2127678,
+ "znaki": 200000000.0,
+ "kroki": 12434,
+ "czas": 323.95813727378845,
+ "bpc": 0.6975077971238052,
+ "aktywne_mlp": 100.02493857172732,
+ "impulsy_wej": [
+  146.02049901245758,
+  262.2885799508877,
+  143.82807421810418
+ ],
+ "energia_pJ": 1214946.4800353409,
+ "krzywa": [
+  {
+   "znaki": 20000000.0,
+   "bpc": 0.9093608452309205
+  },
+  {
+   "znaki": 50000000.0,
+   "bpc": 0.8122789040621665
+  }
+ ],
+ "probka": "\nOne day, a little girl named Sue went to the store with her mom. Sue saw a big bricks in the yard. She wanted to see what was behind her mom. Sue asked her mom, \"Can you go with the bricks?\" Her mom said, \"Yes, come to the store.\"\nAt the store, Sue saw many pretty things. She saw a pretty flower, a shiny, pretty flower, and she wanted. She said, \"Mom, I love the flower!\" Her mom smiled and said, \"I love you, Sue. But you should not being nice. You are rude and naughty. Let's do that we have to be nice.\"\nSue and her mom went to the store nice things. They found out a big, pretty flower, and they all sat down to enjoy the flower. They picked it up and bought it. After some time they read, Sue and her mom talked about the flower. The flower was happy and always stayed nice.\n\nOnce upon a time, there was a big journey. In this town, there lived a blue house. In the house, there was a big car that could go fast and zoom around.\nOne day, a little boy came to"
+}

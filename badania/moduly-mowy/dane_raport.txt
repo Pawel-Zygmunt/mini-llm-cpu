@@ -1,0 +1,14 @@
+JĘZYK: trening 200000 unikalnych zdań, test 2000 (odłożone pary podmiot-czasownik: 16/96)
+  część wspólna trening/test: 0 zdań; parser sprawdził 20000+2000 zdań: 0 błędów zgodności
+  test: liczba mnoga 0.50, z atraktorem (wtrącony rzeczownik o innej liczbie) 0.57
+  trening: liczba mnoga 0.50, z atraktorem 0.60, średnia długość 9.2
+LICZBY: odłożone wzorce przerw [(1, 1), (2, 1), (0, 3)]
+LICZBY: unikalnych wejść trening 1300, test 290, wspólnych 0; rozkład odpowiedzi (trening) min/max udział 0.097/0.102
+PRZESTRZEN: unikalnych wejść trening 2529, test 272, wspólnych 0; rozkład odpowiedzi (trening) min/max udział 0.119/0.134
+SEKWENCJA: unikalnych wejść trening 10953, test 691, wspólnych 0; rozkład odpowiedzi (trening) min/max udział 0.122/0.128
+Przykłady zdań testowych:
+  THE n9S THAT tv0 THE n6S iv0  -> .   [czasownik główny po pozycji 5, mnoga=1, atraktor=0]
+  THE adj1 n5S THAT THE n6S tv2 iv3  -> .   [czasownik główny po pozycji 6, mnoga=1, atraktor=0]
+  THE adj0 n1 NEAR THE adj1 n6S iv2S  -> .   [czasownik główny po pozycji 6, mnoga=0, atraktor=1]
+  THE adj4 n0S THAT THE n3 tv0S iv5  -> .   [czasownik główny po pozycji 6, mnoga=1, atraktor=1]
+  THE adj4 n2S NEAR THE n7S THAT THE adj5 n5S tv0 iv1  -> .   [czasownik główny po pozycji 10, mnoga=1, atraktor=0]

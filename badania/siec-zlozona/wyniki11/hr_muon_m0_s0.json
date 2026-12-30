@@ -1,0 +1,31 @@
+{
+ "nazwa": "hr_muon_m0_s0",
+ "siec": "hr",
+ "opt": "muon",
+ "mod": 0,
+ "seed": 0,
+ "szer": 192,
+ "parametry": 2916844,
+ "znaki": 200000000.0,
+ "kroki": 12434,
+ "czas": 400.1461133956909,
+ "bpc": 0.6016464013344053,
+ "aktywne_mlp": 386.8264259201171,
+ "impulsy_wej": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "energia_pJ": 2585592.37632,
+ "krzywa": [
+  {
+   "znaki": 20000000.0,
+   "bpc": 0.8487065467649499
+  },
+  {
+   "znaki": 50000000.0,
+   "bpc": 0.7379866913895446
+  }
+ ],
+ "probka": "\nOne day, a little girl named Lucy went to the store with her mom. They wanted to buy a big toy for Lucy. Lucy was very happy because she knew her mom was busy. She told Lucy a plan to go to the store.\nAt the store, Lucy saw many things to buy. There were pretty flowers, red, and green. Lucy saw a small chair, so she asked her mom, \"Can I buy this flower, please?\" Her mom said, \"Yes, you can. But be careful.\"\nLucy went to the store and found a big, red fruit. She put it in her bag and started to eat the fruit. She felt careful not to get too hot. Her mom saw her and said, \"Lucy, that is a talking fruit.\"\nLucy thought it was a great idea. She picked up a big, red fruit and took a bite. The fruit was very sour! She shared it with her friends. Everyone liked the fruit and loved it too. Now, Lucy's mom was very proud of her for the orange fruit.\n\n\n\nLily and Ben are friends who like to play near the road. One day, they go out to the river to see the ducks, the"
+}

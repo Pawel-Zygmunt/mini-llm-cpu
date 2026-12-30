@@ -1,0 +1,3 @@
+# NC2. Dodatkowa kontrola czasu
+
+Po pierwszej serii, przed dodatkowymi treningami. Porównuję ten sam transformer (5 epok) z pojedynczą siecią (10 epok) i 16 gałęziami z kanałem (8 epok). Liczby epok wynikają z czasu pierwszych treningów 3,32 / 1,56 / 1,92 s. Zakładam zbliżony czas, jeśli różnica średnich nie przekroczy 15%. Każdy model korzysta z kroku wybranego poprzednio na walidacji. Harmonogram uczenia rozciągam do nowej liczby epok. Trzy te same ziarna, bez zmiany protokołu głównego. To dodatkowe porównanie eksploracyjne, modele mają większą liczbę powtórzeń tych samych danych. Ponownie mierzę także 5 epok transformera w tej serii dla kontroli zmiennego obciążenia. Nie wymieniam wyników głównego badania.
