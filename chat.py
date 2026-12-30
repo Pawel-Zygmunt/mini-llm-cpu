@@ -10,7 +10,7 @@ tok = Tokenizer.from_file(os.environ.get('TOK', 'checkpoints/chat_tok.json'))
 S = {t: tok.token_to_id(t) for t in ['<|eot|>', '<|user|>', '<|assistant|>', '<|end|>']}
 
 @torch.no_grad()
-def generate(ids, temp=0.7, top_k=40, max_new=200, rep_pen=1.15):
+def generate(ids, temp=0.5, top_k=40, max_new=200, rep_pen=1.15):
     x = torch.tensor([ids]); out = []
     for _ in range(max_new):
         lg = model(x[:, -cfg.T:])[0, -1].float()

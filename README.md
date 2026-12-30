@@ -36,7 +36,7 @@ python train_chat.py --hours 4         # resumable: if interrupted, run the same
 python chat.py                         # interactive chat
 ```
 
-Pretrained weights are included, so you can sample or chat without training (`chat17m.pt` is added when its multi-hour run finishes):
+Pretrained weights are included, so you can sample or chat without training 
 
 ```bash
 python sample.py checkpoints/tinystories_5min.pt "Lily wanted to"
@@ -80,6 +80,47 @@ python chat.py checkpoints/chat17m.pt "Hi! Can you tell me a short story about a
 **GPT-2 baseline AdamW LR:** 2e-3 gives 4.55, 6e-3 gives 4.81 and 1e-2 gives 4.97. A higher LR is *worse* without QK-norm and zero-init.
 
 The single biggest hyperparameter win was a **3× higher LR for the (std-1, tied) embedding** in AdamW.
+
+## Results: the 4-hour chat model
+
+`python train_chat.py --hours 4` on the same 4 vCPUs: 17.3M params, 4,135 steps, **68M tokens** (about 4 tokens per parameter, so heavily under-trained by Chinchilla standards).
+
+| Step | Time | Tokens | Val loss TinyStories | Val loss FineWeb-Edu | Val loss chat (assistant tokens) |
+|---|---|---|---|---|---|
+| 1000 | 1.0 h | 16M | 2.04 | 4.31 | 3.23 |
+| 2000 | 1.9 h | 33M | 1.84 | 4.01 | 2.84 |
+| 3000 | 2.9 h | 49M | 1.71 | 3.79 | 2.59 |
+| 4000 (annealing) | 3.9 h | 66M | 1.64 | 3.71 | 2.32 |
+| **final** | 4.0 h | 68M | **1.60** | **3.74** | **2.30** |
+
+The chat loss drops fastest in the last quarter, which is the annealing phase (chat-heavy data, assistant-only loss, LR decaying to 0).
+
+Unedited samples (`chat.py`, temperature 0.3–0.6, one turn each):
+
+```
+you> Hello!
+bot> Hello! How can I help you today?
+
+you> Tell me a story about a little dog.
+bot> The story is about a young dog named Max. Max loved to play and run around in the park, but he also
+     loved to explore the world with his friends. One day, while Max was playing, he saw something new. It
+     was a big box with a picture of a cat on it. Max thought it was the cat's toy! He wanted to see what
+     was inside the box...
+
+you> What should I do if I feel sad?
+bot> It's natural to feel sad when you're feeling sad. It can be a sign of a sadness, a fear of being alone,
+     or anger in your mind. However, it's essential to approach this situation with empathy and
+     understanding.
+
+you> What is the capital of France?
+bot> The capital of France is the capital of France. It's a beautiful capital, with its own unique style and
+     style. The capital of France is famous for its rich history, art, and cultural significance.
+
+you> What is 2 + 3?
+bot> You can start by asking your question to answer the questions of 3 + 4 or 6.
+```
+
+**What it can and cannot do.** It has learned the *form* of an assistant: greetings, turn-taking, stopping at `<|end|>`, markdown lists, empathetic phrasing. It tells coherent little stories. It has essentially **no facts and no arithmetic**: 17M parameters and 68M tokens are far too little for knowledge. To go further, the cheapest steps are more hours (it is far from converged) and a larger model once you have the time budget for about 20 tokens per parameter.
 
 ---
 
@@ -159,7 +200,7 @@ Because it is tied to the clock, the same command uses the budget optimally on a
 * **bf16 autocast:** on CPUs with AMX/AVX512-BF16 (Xeon Sapphire Rapids+) and on Apple M-series it gives about **1.7×** over fp32. `train.py` turns it on automatically; force it with `--bf16 0/1`.
 * **`torch.compile`:** about **1.4×**, mainly by fusing the many element-wise ops: RMSNorm, RoPE, ReLU², gates, softcap. The first compile takes 30–60 s; later runs hit the cache in about 8 s.
 * **`F.scaled_dot_product_attention(is_causal=True)`:** uses the fused CPU flash-attention kernel.
-* **Throughput** on 4 Xeon cores: about 15–18k tok/s for the 5.8M model, about 6.3k tok/s for the 17M model, and about 4.6k tok/s for a 29M one.
+* **Throughput** on 4 Xeon cores: about 15–18k tok/s for the 5.8M model, for the T=512 chat models a micro-benchmark gave 6.3k tok/s at 17M and 4.6k at 29M; the real 4-hour 17M run averaged 4.7k tok/s (data loading and evals included).
 * **Profiling the uncompiled step** showed matmuls at about 22% and element-wise ops (`mul`, `copy`, `div`) at about 30%. That is why compile matters so much on CPU.
 
 ### 6. Data
@@ -170,7 +211,7 @@ Because it is tied to the clock, the same command uses the budget optimally on a
 
 ### 7. Chat model recipe (`train_chat.py`)
 
-* **Model size:** 17.3M params, chosen with a Chinchilla-style estimate. 4 h × ~6.3k tok/s ≈ 90M tokens. Compute-optimal for that budget would be about 8–10M params, and 29M would be heavily under-trained, so 17M is a compromise that keeps some capacity for chat.
+* **Model size:** 17.3M params, chosen with a Chinchilla-style estimate. 4 h at a benchmarked ~6k tok/s is about 90M tokens; the real run averaged 4.7k tok/s and saw 68M. Compute-optimal for that budget would be about 8–10M params, and 29M would be heavily under-trained, so 17M is a compromise that keeps some capacity for chat.
 * **Data:**
   * TinyStories, 76M tokens.
   * FineWeb-Edu, 114M tokens from one shard of `sample/10BT`.
